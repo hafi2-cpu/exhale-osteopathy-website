@@ -122,4 +122,13 @@ settings and redirects be exported and imported.
 - The current live site has no Search Console or Analytics, so there is nothing to carry over.
 - At launch: new Search Console Domain property and new GA4 property, under the same Google login and Analytics account as Exhale (separate properties). Link GA4 to the same Google Ads account. Add a cookie banner for Analytics.
 - Pricing: laser uses Exhale's prices (£75 initial with laser, £40 for 25 mins, £210 for a course of 6). Acupuncture is part of the session at no extra charge.
-- Reviews: Widgets for Google Reviews (Trustindex) plugin installed on staging; to be connected to the Lichfield Google profile.
+- Reviews: static section in Exhale's style on the homepage, osteopathy, massage and area pages, using genuine Google reviews (data/reviews.json, copied 1 Dec 2026, 23 reviews at 5.0). The Widgets for Google Reviews plugin was used to fetch them and is now deactivated; reactivate it to fetch newer reviews.
+
+## Area pages (built 1 Dec 2026, publish 2 to 4 weeks after launch)
+- /osteopath-tamworth/ (467), /osteopath-burntwood/ (468), /osteopath-whittington-alrewas-fradley/ (469), /osteopath-rugeley-armitage/ (470). Titles and descriptions are in seo/titles.json.
+- Linked from the footer ("Areas we cover") and the contact page.
+- At launch: set these 4 pages to Draft, and rebuild the footer and contact page with window.LOP_AREAS = false so the links are hidden.
+- 2 to 4 weeks after launch, once the "osteopath lichfield" ranking is steady: publish the 4 pages, rebuild footer and contact without that flag, and request indexing in Search Console.
+- Also then: add Tamworth, Burntwood, Whittington, Alrewas, Fradley, Rugeley and Armitage as service areas on the Google Business Profile.
+- Drive times on the pages are approximate ("about 20 minutes"); check them before publishing.
+- Shenstone was left out on purpose because it sits between the two clinics and is better served by Exhale.
