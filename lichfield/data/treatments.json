@@ -722,6 +722,10 @@
     {
      "q": "Is there any downtime?",
      "a": "No. You can return to normal activities straight away."
+    },
+    {
+     "q": "How much does laser therapy cost?",
+     "a": "An initial consultation with laser treatment is £75, a 25-minute laser session is £40, and a course of 6 sessions is £210 (£35 per session). Laser can also be added to an osteopathy or physiotherapy appointment."
     }
    ]
   },
@@ -869,6 +873,10 @@
     {
      "q": "Can it be added to my osteopathy appointment?",
      "a": "Yes. Acupuncture is often used as part of an osteopathy session."
+    },
+    {
+     "q": "How much does acupuncture cost?",
+     "a": "Acupuncture is part of your treatment session, so there is no extra charge."
     }
    ]
   }

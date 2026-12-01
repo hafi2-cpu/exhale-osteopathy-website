@@ -157,7 +157,7 @@
     const fq = one(els, id('faqs'));
     R.faqs(W([fq], 'nested-accordion')[0], [
       { q: 'Do I need a GP referral?', a: 'No. You can book directly with us online or by phone.' },
-      { q: 'How much does it cost?', a: 'An initial consultation and treatment is £75 and a follow-up appointment is £60. Physiotherapy is £75 for a one-hour new patient appointment and £60 for a 45-minute follow-up. Massage is £40 for 30 minutes, £60 for 60 minutes or £80 for 90 minutes.' },
+      { q: 'How much does it cost?', a: 'An initial consultation and treatment is £75 and a follow-up appointment is £60. Physiotherapy is £75 for a one-hour new patient appointment and £60 for a 45-minute follow-up. Massage is £40 for 30 minutes, £60 for 60 minutes or £80 for 90 minutes. Laser therapy is £40 per 25-minute session, and acupuncture is included in your session at no extra charge.' },
       { q: 'What can I expect at my first session?', a: 'Your initial consultation will include a detailed case history, as well as careful observation and examination using palpation (feel through touch) to find areas of restriction, strain and weakness in the body.' },
       { q: 'How many sessions will I need?', a: 'It depends on the condition and the person we are treating. The aim is to keep your appointments to a minimum, and your osteopath will usually be able to tell you by the second treatment how many are likely to be needed.' },
       { q: 'How will I feel after a treatment?', a: 'You may feel a little sore or achy for up to 48 hours after a treatment. Most people usually start feeling better after this.' },
@@ -169,17 +169,18 @@
   /* ================= PRICING ================= */
   R.pricing = () => {
     const els = XF.base(XF.src('p357'));
-    hero(els, 'Pricing', 'Our fees', 'Osteopathy, physiotherapy and massage fees at Lichfield Osteopathic Practice. Book online, or call us if you have any questions.', 'exhale-condbg-hd.jpg', 'Hands-on treatment at Lichfield Osteopathic Practice');
+    hero(els, 'Pricing', 'Our fees', 'Osteopathy, physiotherapy, massage and laser therapy fees at Lichfield Osteopathic Practice. Acupuncture is included in your session. Book online, or call us if you have any questions.', 'exhale-condbg-hd.jpg', 'Hands-on treatment at Lichfield Osteopathic Practice');
     const hb = W([els[0]], 'button'); if (hb[1]) { hb[1].settings.text = 'New patients'; hb[1].settings.link = Object.assign({}, hb[1].settings.link, { url: '/new-patients/' }); }
     const fees = one(els, id('fees'));
     TXT([fees])[0].settings.editor = P('Choose a treatment to see what’s included and what it costs. Not sure which to book? Call us on 01543 252673 and we will help.');
     const tabs = W([fees], 'nested-tabs')[0];
-    // keep Osteopathy, Physiotherapy, Massage (laser and acupuncture prices for Lichfield to follow)
-    const keep = tabs.elements.map(t => H([t]).some(h => /^(Osteopathy|Physiotherapy|Sports Massage)$/.test(h.settings.title)));
-    tabs.elements = tabs.elements.filter((_, i) => keep[i]);
-    tabs.settings.tabs = tabs.settings.tabs.filter((_, i) => keep[i]);
+    // all five tabs: laser prices as Exhale; acupuncture is part of the session at no extra charge
     tabs.settings.tabs.forEach(t => { if (/Massage/.test(t.tab_title)) t.tab_title = 'Massage'; });
-    const [o, ph, m] = tabs.elements;
+    const [o, ph, m, la, ac] = tabs.elements;
+    setT([ac], /^Acupuncture with osteopathy$/, 'Acupuncture as part of your session');
+    setX([ac], /^Usually combined with an osteopathy/, P('Acupuncture is given as part of your treatment session where appropriate. You pay the normal appointment fee and nothing extra.'));
+    setT([ac], /^From £60$/, 'No extra charge');
+    setX([ac], /^Dry needling is included/, P('Acupuncture and dry needling are included in your session at no extra cost. Your clinician will check it’s suitable for you first.'));
     setX([o], /^Initial consultations include/, P('Not sure which to book? Call us on 01543 252673 and we will help.'));
     setT([o], /^Returning patient treatment/, 'Follow-up appointment');
     setX([o], /^Ongoing treatment/, P('A follow-up treatment session where we review your progress and continue with your treatment plan.'));
