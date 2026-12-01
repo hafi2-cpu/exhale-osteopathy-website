@@ -6,6 +6,7 @@ html body .elementor .e-con.e-parent.ex-tone-deep,html body .elementor .e-con.sb
 html body .elementor .e-con.sb-glance-sec,html body .elementor .e-con.ex-bookband{background-color:#6B6E50!important}
 html body [data-elementor-type=footer] .e-con.e-parent{background-color:#3B3A28!important}
 html body .sb-fee-ic,html body .sb-chips li:first-child,html body .sb-quals .sb-reg a{background:#5B5E44!important;border-color:#5B5E44!important}
+html body .elementor .e-con.sb-heroB::after{background:linear-gradient(90deg,rgba(52,54,38,.66) 0%,rgba(52,54,38,.34) 45%,rgba(52,54,38,.05) 100%),linear-gradient(180deg,rgba(52,54,38,.32) 0%,rgba(52,54,38,0) 30%,rgba(52,54,38,.32) 100%)!important}
 /* readable text on the lighter panels */
 html body :is(.sb-heroS,.sb-heroB,.sb-sec--dark,.ex-shade,.ex-callcard,.sb-panel) .sb-kicker :is(.elementor-heading-title,a){color:#E6E3B8!important}
 html body :is(.sb-heroS,.sb-heroB,.sb-sec--dark,.sb-panel) :is(.sb-lead,.sb-text) :is(p,li){color:#F4EFEB!important}
