@@ -9,6 +9,7 @@
   const SITE = { name: 'Lichfield Osteopathic Practice', addr: '30 Rotten Row, Lichfield, Staffordshire, WS13 6JB', phone: '01543 252673', tel: 'tel:+441543252673',
     maps: 'https://www.google.com/maps/search/?api=1&query=Lichfield+Osteopathic+Practice+30+Rotten+Row+Lichfield+WS13+6JB' };
   R.SITE = SITE;
+  R.AREAS = [['/osteopath-tamworth/', 'Tamworth'], ['/osteopath-burntwood/', 'Burntwood'], ['/osteopath-whittington-alrewas-fradley/', 'Whittington, Alrewas &amp; Fradley'], ['/osteopath-rugeley-armitage/', 'Rugeley &amp; Armitage']];
   const TEAM = [
     ['freta', 'Freta Teklesenbet', 'Registered Osteopath'], ['emma', 'Emma Thompson', 'Registered Osteopath'],
     ['hafi', 'Hafi Rahman', 'Registered Osteopath'], ['david', 'David Brown', 'Registered Osteopath'],
@@ -107,8 +108,8 @@
       teamGrid.settings.grid_columns_grid_tablet = { unit: 'fr', size: 3, sizes: [] };
       teamGrid.settings.grid_columns_grid_mobile = { unit: 'fr', size: 2, sizes: [] };
     }
-    // No genuine Lichfield reviews yet: drop the reviews section; schema lives in the footer
-    XF.remove(els, XF.one(els, e => e.settings && e.settings._element_id === 'reviews').e);
+    // Genuine Google reviews (static, as on Exhale); schema lives in the footer
+    R.fillReviews(XF.one(els, e => e.settings && e.settings._element_id === 'reviews').e, 'Trusted by Lichfield patients since 1983', 'home');
     XF.all(els, e => e.widgetType === 'html' && /application\/ld\+json/.test(e.settings.html || '')).forEach(x => XF.remove(els, x.e));
     tryT(els, /^Book online, call the clinic/, '<p>Book online, or call us on 01543 252673 if you’d like a quick chat before booking.</p>');
     tryT(els, /^New to osteopathy\? See exactly/, 'New to the practice? See how your first appointment works.');
@@ -165,7 +166,8 @@
     T(els, /^<p><a href="\/osteopathy\/">Osteopathy/, ['/osteopathy/|Osteopathy', '/peadiatric-osteopathy/|Cranial &amp; Paediatric Osteopathy', '/physiotherapy/|Physiotherapy', '/massage/|Sports &amp; Deep Tissue Massage', '/acupuncture/|Acupuncture', '/laser-therapy/|Laser Therapy']
       .map(x => { const [h, t] = x.split('|'); return '<p><a href="' + h + '">' + t + '</a></p>'; }).join(''));
     const clinics = XF.one(els, e => e.widgetType === 'text-editor' && /Rotten Row|ex-ft-sep/.test(e.settings.editor)).e;
-    clinics.settings.editor = '<p>Lichfield Osteopathic Practice<br>30 Rotten Row, Lichfield, WS13 6JB<br><a href="tel:+441543252673">01543 252673</a></p><hr class="ex-ft-sep"><p>Our sister clinic<br><a class="ex-underline" href="https://exhaleosteopathy.co.uk/">Exhale Osteopathy, Sutton Coldfield</a></p>';
+    clinics.settings.editor = '<p>Lichfield Osteopathic Practice<br>30 Rotten Row, Lichfield, WS13 6JB<br><a href="tel:+441543252673">01543 252673</a></p><hr class="ex-ft-sep"><p>Our sister clinic<br><a class="ex-underline" href="https://exhaleosteopathy.co.uk/">Exhale Osteopathy, Sutton Coldfield</a></p>'
+      + (window.LOP_AREAS === false ? '' : '<hr class="ex-ft-sep"><p>Areas we cover<br>' + R.AREAS.map(([u, t]) => '<a class="ex-underline" href="' + u + '">' + t + '</a>').join(', ') + '</p>');
     // Registered with: GOsC and HCPC only
     const chips = XF.all(els, e => e.widgetType === 'image' && /ex-ft-chip/.test(e.settings._css_classes || '')).map(x => x.e);
     chips.forEach((c, i) => { if (i > 1) XF.remove(els, c); else c.settings.image = Object.assign({}, c.settings.image, XF.img(i ? 'hcpc' : 'gosc'), { alt: i ? 'HCPC registered' : 'General Osteopathic Council registered' }); });
@@ -195,6 +197,30 @@
     await $e.run('document/save/update', { document: kit });
     await $e.run('panel/global/close');
     return Object.keys(s).length;
+  };
+
+  /* Static reviews section: fill an Exhale reviews block (home or treatment layout) with genuine Google reviews from data/reviews.json */
+  R.fillReviews = (sec, title, set) => {
+    const RV = window.LOP_DATA.reviews; const list = (Array.isArray(set) ? set : RV[set]).map(k => RV.all[k]);
+    const hs = XF.all([sec], e => e.widgetType === 'heading').map(x => x.e);
+    const th = hs.find(h => /ex-h2u|sb-h2/.test(h.settings._css_classes || h.settings.css_classes || '')) || hs[1];
+    if (th && title) th.settings.title = title;
+    XF.all([sec], e => e.widgetType === 'html' && /gbadge/.test(e.settings.html || '')).forEach(x => { x.e.settings.html = '<div class="ex-gbadge"><span>Google</span><span>' + RV.rating + '</span><span>★★★★★</span></div>'; });
+    hs.filter(h => /^\d\.\d$/.test(h.settings.title)).forEach(h => { h.settings.title = RV.rating; });
+    hs.filter(h => /See all reviews/.test(h.settings.title)).forEach(h => { h.settings.title = '<a href="' + SITE.maps + '" target="_blank" rel="noopener">See all reviews on Google →</a>'; });
+    // cards = containers holding a quoted text-editor
+    const cards = XF.all([sec], e => e.elType === 'container' && (e.elements || []).some(c => c.widgetType === 'text-editor' && /“/.test(c.settings.editor || ''))).map(x => x.e);
+    const grid = XF.all([sec], e => e.elType === 'container' && (e.elements || []).includes(cards[0]))[0].e;
+    const pat = cards[0];
+    grid.elements = list.map(r => {
+      const c = XF.clone(pat);
+      c.elements.find(w => w.widgetType === 'text-editor').settings.editor = '<p>“' + r.q + '”</p>';
+      const nh = c.elements.filter(w => w.widgetType === 'heading'); nh[nh.length - 1].settings.title = r.n;
+      return c;
+    });
+    ['hide_desktop', 'hide_tablet_extra', 'hide_tablet', 'hide_mobile'].forEach(k => { delete sec.settings[k]; });
+    sec.settings._element_id = 'reviews';
+    return sec;
   };
 
   /* Customizer "Additional CSS" (where Exhale keeps the new design's CSS), recoloured */

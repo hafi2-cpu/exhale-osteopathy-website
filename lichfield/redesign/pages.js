@@ -106,6 +106,17 @@
     try { return R.treatmentFrom(key, XF.B[TSRC[key]] ? TSRC[key] : 'p150'); }
     catch (e) { console.warn('treatment ' + key + ' on its own Exhale layout failed (' + e.message + '); using the osteopathy layout with its photos'); return withPhotos(R.treatmentFrom(key, 'p150'), R.photosOf(TSRC[key])); }
   };
+  /* Area pages (Tamworth, Burntwood, villages, Rugeley): the osteopathy layout with area copy */
+  R.area = (key) => {
+    const s = window.LOP_DATA.treat.S[key];
+    const els = R.treatmentFrom(key, 'p150');
+    const hh = H([els[0]]);
+    hh[0].settings.title = '<a href="/">Home</a> → <a href="/contact/">Find us</a> → ' + s.name;
+    XF.all(els, e => e.widgetType === 'html' && /<picture/.test(e.settings.html || '')).forEach(x => { x.e.settings.html = x.e.settings.html.replace(/alt="[^"]*"/, 'alt="An osteopath treating a patient at Lichfield Osteopathic Practice"'); });
+    const book = one(els, cls(/ex-lfbook/)); H([book])[0].settings.title = 'Book an appointment';
+    const fq = XF.all(els, e => e.settings && e.settings._element_id === 'faqs')[0]; if (fq) H([fq.e])[1].settings.title = 'Your questions, answered';
+    return els;
+  };
   R.treatmentFrom = (key, src) => {
     const s = window.LOP_DATA.treat.S[key]; if (!s) throw new Error('no treatment ' + key);
     const els = XF.base(XF.src(src));
@@ -177,17 +188,12 @@
     const ts = one(els, cls(/ex-teamsec/));
     H([ts])[1].settings.title = s.team.length > 1 ? 'Your ' + esc(short) + ' team' : 'Your ' + esc(short) + ' practitioner';
     R.perso(one([ts], cls(/ex-team3/)), s.team);
-    // no genuine Lichfield reviews yet; the massage page keeps a hidden placeholder to drop them into
+    // genuine Google reviews where we have ones about this treatment; otherwise no reviews block
     const rv = one(els, cls(/ex-rv/));
-    if (key === 'massage') {
-      Object.assign(rv.settings, { hide_desktop: 'hidden-desktop', hide_tablet_extra: 'hidden-tablet_extra', hide_tablet: 'hidden-tablet', hide_mobile: 'hidden-mobile', _element_id: 'reviews' });
-      H([rv])[1].settings.title = 'What our patients say';
-      XF.all([rv], e => e.widgetType === 'html' && /gbadge/.test(e.settings.html || '')).forEach(x => { x.e.settings.html = '<!-- TODO: add 2 or 3 genuine Google reviews about massage or Zoe, then show this section (Advanced > Responsive: untick Hide). -->'; });
-      XF.all([rv], cls(/ex-rvcard/)).forEach(({ e: card }) => {
-        TXT([card]).forEach(t => { t.settings.editor = '<p>[Review text: paste a genuine Google review here]</p>'; });
-        const hs = H([card]); if (hs.length > 1) hs[hs.length - 1].settings.title = '[Name, initial]';
-      });
-    } else XF.remove(els, rv);
+    const RVT = { massage: ['What our massage <em class="sb-it">patients say</em>', 'massage'], osteo: ['What our osteopathy <em class="sb-it">patients say</em>', 'osteo'] };
+    if (s.reviews) R.fillReviews(rv, s.reviews[0], s.reviews[1]);
+    else if (RVT[key]) R.fillReviews(rv, RVT[key][0], RVT[key][1]);
+    else XF.remove(els, rv);
     // FAQs
     const fq = one(els, id('faqs'));
     if (s.faqs && s.faqs.length) { H([fq])[1].settings.title = 'Your ' + esc(short) + ' questions, answered'; R.faqs(W([fq], 'nested-accordion')[0], s.faqs); }

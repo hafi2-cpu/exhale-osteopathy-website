@@ -879,6 +879,558 @@
      "a": "Acupuncture is part of your treatment session, so there is no extra charge."
     }
    ]
+  },
+  "tamworth": {
+   "name": "Tamworth",
+   "short": "Lichfield",
+   "h1": "Osteopath near Tamworth",
+   "lead": "Osteopathy, physiotherapy and sports massage for people in Tamworth, at Lichfield Osteopathic Practice, about 20 minutes away by car.",
+   "heroImg": "osteo-freta",
+   "heroPos": "60% 35%",
+   "facts": [
+    {
+     "k": "From Tamworth",
+     "v": "About 20 mins",
+     "icon": "clock"
+    },
+    {
+     "k": "Clinic",
+     "v": "30 Rotten Row, Lichfield",
+     "icon": "pin"
+    },
+    {
+     "k": "Initial consultation",
+     "v": "£75",
+     "icon": "pound"
+    },
+    {
+     "k": "GP referral",
+     "v": "Not needed",
+     "icon": "check"
+    }
+   ],
+   "introTitle": "Treatment close to Tamworth",
+   "intro": [
+    "If you live or work in Tamworth, our clinic at 30 Rotten Row in Lichfield is a short drive along the A51. Lichfield Osteopathic Practice has been treating patients since 1983.",
+    "Our team of registered osteopaths, a physiotherapist and massage therapists can help with back and neck pain, sports injuries, joint problems and more. You can book online, with evening and Saturday appointments for people who work."
+   ],
+   "ticks": [
+    "Registered osteopaths, a physiotherapist and massage therapists",
+    "Evening and Saturday appointments",
+    "Parking outside, and free parking nearby"
+   ],
+   "introImg": "osteo-arm",
+   "introAlt": "An osteopath treating a patient at Lichfield Osteopathic Practice",
+   "sections": [
+    {
+     "id": "getting-here",
+     "title": "Getting here from Tamworth",
+     "paras": [
+      "Head west out of Tamworth on the A51 towards Lichfield. The clinic is at 30 Rotten Row, a few minutes’ walk from Lichfield city centre.",
+      "There is parking outside, and free parking at Tesco a few minutes’ walk away."
+     ]
+    },
+    {
+     "id": "treatments",
+     "title": "Treatments for Tamworth patients",
+     "paras": [
+      "We offer <a class=\"ex-underline-olive ex-w400\" href=\"/osteopathy/\">osteopathy</a>, <a class=\"ex-underline-olive ex-w400\" href=\"/peadiatric-osteopathy/\">cranial and paediatric osteopathy</a>, <a class=\"ex-underline-olive ex-w400\" href=\"/physiotherapy/\">physiotherapy</a>, <a class=\"ex-underline-olive ex-w400\" href=\"/massage/\">sports and deep tissue massage</a>, <a class=\"ex-underline-olive ex-w400\" href=\"/acupuncture/\">acupuncture</a> and <a class=\"ex-underline-olive ex-w400\" href=\"/laser-therapy/\">laser therapy</a>, all at one clinic.",
+      "Not sure which is right for you? Call us on 01543 252673 and we’ll help you choose."
+     ]
+    },
+    {
+     "id": "why-lichfield",
+     "title": "Why patients travel to us",
+     "paras": [
+      "Lichfield Osteopathic Practice was established in 1983. Our osteopaths are registered with the General Osteopathic Council and our physiotherapist with the HCPC, and your first appointment includes a full assessment so we can explain what’s going on and agree a plan with you.",
+      "Evening and Saturday appointments make it easier to fit treatment around work, school or training."
+     ]
+    }
+   ],
+   "techniques": [],
+   "condsTitle": "What we can help with",
+   "condsLead": "Patients see us for a wide variety of problems. Not sure if we can help? Call us on 01543 252673 for a quick chat before you book.",
+   "conds": [
+    "Back pain",
+    "Shoulder &amp; neck pain",
+    "Headaches",
+    "Knee &amp; ankle pain",
+    "Sciatica",
+    "Sports injuries",
+    "Arthritis pain",
+    "Changes to posture in pregnancy"
+   ],
+   "steps": [
+    {
+     "n": "01",
+     "t": "Your case history",
+     "d": "Your first appointment starts with a detailed case history."
+    },
+    {
+     "n": "02",
+     "t": "Examination",
+     "d": "Careful observation and examination, using palpation (feel through touch) to find areas of restriction, strain and weakness."
+    },
+    {
+     "n": "03",
+     "t": "Diagnosis &amp; plan",
+     "d": "We explain the diagnosis. By the second treatment your osteopath can usually tell you how many treatments are likely to be needed."
+    },
+    {
+     "n": "04",
+     "t": "After treatment",
+     "d": "You may feel a little sore or achy for up to 48 hours. Most people usually start feeling better after this."
+    }
+   ],
+   "team": [
+    "freta",
+    "emma",
+    "hafi",
+    "david",
+    "emre",
+    "zoe"
+   ],
+   "faqs": [
+    {
+     "q": "How far is the clinic from Tamworth?",
+     "a": "Lichfield Osteopathic Practice is at 30 Rotten Row, Lichfield WS13 6JB. From Tamworth it is about 7 miles, or roughly 20 minutes by car along the A51."
+    },
+    {
+     "q": "Is there parking?",
+     "a": "Yes. There is parking outside, and free parking at Tesco a few minutes’ walk away."
+    },
+    {
+     "q": "Do you have evening and Saturday appointments?",
+     "a": "Yes. We’re open Monday to Saturday, with evening appointments in the week and Saturday morning appointments. You can book online at any time."
+    },
+    {
+     "q": "Do I need a GP referral?",
+     "a": "No. You can book directly with us, with no need to see your GP first."
+    },
+    {
+     "q": "How much does it cost?",
+     "a": "An initial osteopathy consultation and treatment is £75 and a follow-up is £60. See our <a class=\"ex-underline-olive ex-w400\" href=\"/pricing/\">pricing page</a> for physiotherapy, massage and laser fees."
+    }
+   ],
+   "area": true,
+   "reviews": [
+    "What our <em class=\"sb-it\">patients say</em>",
+    "area"
+   ]
+  },
+  "burntwood": {
+   "name": "Burntwood",
+   "short": "Lichfield",
+   "h1": "Osteopath near Burntwood",
+   "lead": "Osteopathy, physiotherapy and sports massage for people in Burntwood, at Lichfield Osteopathic Practice, about 15 minutes away by car.",
+   "heroImg": "osteo-freta",
+   "heroPos": "60% 35%",
+   "facts": [
+    {
+     "k": "From Burntwood",
+     "v": "About 15 mins",
+     "icon": "clock"
+    },
+    {
+     "k": "Clinic",
+     "v": "30 Rotten Row, Lichfield",
+     "icon": "pin"
+    },
+    {
+     "k": "Initial consultation",
+     "v": "£75",
+     "icon": "pound"
+    },
+    {
+     "k": "GP referral",
+     "v": "Not needed",
+     "icon": "check"
+    }
+   ],
+   "introTitle": "Treatment close to Burntwood",
+   "intro": [
+    "From Burntwood, our clinic at 30 Rotten Row in Lichfield is a short drive. Lichfield Osteopathic Practice has been treating patients since 1983.",
+    "Our team of registered osteopaths, a physiotherapist and massage therapists can help with back and neck pain, sports injuries, joint problems and more. You can book online, with evening and Saturday appointments for people who work."
+   ],
+   "ticks": [
+    "Registered osteopaths, a physiotherapist and massage therapists",
+    "Evening and Saturday appointments",
+    "Parking outside, and free parking nearby"
+   ],
+   "introImg": "osteo-arm",
+   "introAlt": "An osteopath treating a patient at Lichfield Osteopathic Practice",
+   "sections": [
+    {
+     "id": "getting-here",
+     "title": "Getting here from Burntwood",
+     "paras": [
+      "Drive east from Burntwood into Lichfield. The clinic is at 30 Rotten Row, a few minutes’ walk from Lichfield city centre.",
+      "There is parking outside, and free parking at Tesco a few minutes’ walk away."
+     ]
+    },
+    {
+     "id": "treatments",
+     "title": "Treatments for Burntwood patients",
+     "paras": [
+      "We offer <a class=\"ex-underline-olive ex-w400\" href=\"/osteopathy/\">osteopathy</a>, <a class=\"ex-underline-olive ex-w400\" href=\"/peadiatric-osteopathy/\">cranial and paediatric osteopathy</a>, <a class=\"ex-underline-olive ex-w400\" href=\"/physiotherapy/\">physiotherapy</a>, <a class=\"ex-underline-olive ex-w400\" href=\"/massage/\">sports and deep tissue massage</a>, <a class=\"ex-underline-olive ex-w400\" href=\"/acupuncture/\">acupuncture</a> and <a class=\"ex-underline-olive ex-w400\" href=\"/laser-therapy/\">laser therapy</a>, all at one clinic.",
+      "Not sure which is right for you? Call us on 01543 252673 and we’ll help you choose."
+     ]
+    },
+    {
+     "id": "why-lichfield",
+     "title": "Why patients choose us",
+     "paras": [
+      "Lichfield Osteopathic Practice was established in 1983. Our osteopaths are registered with the General Osteopathic Council and our physiotherapist with the HCPC, and your first appointment includes a full assessment so we can explain what’s going on and agree a plan with you.",
+      "Evening and Saturday appointments make it easier to fit treatment around work, school or training."
+     ]
+    }
+   ],
+   "techniques": [],
+   "condsTitle": "What we can help with",
+   "condsLead": "Patients see us for a wide variety of problems. Not sure if we can help? Call us on 01543 252673 for a quick chat before you book.",
+   "conds": [
+    "Back pain",
+    "Shoulder &amp; neck pain",
+    "Headaches",
+    "Knee &amp; ankle pain",
+    "Sciatica",
+    "Sports injuries",
+    "Arthritis pain",
+    "Changes to posture in pregnancy"
+   ],
+   "steps": [
+    {
+     "n": "01",
+     "t": "Your case history",
+     "d": "Your first appointment starts with a detailed case history."
+    },
+    {
+     "n": "02",
+     "t": "Examination",
+     "d": "Careful observation and examination, using palpation (feel through touch) to find areas of restriction, strain and weakness."
+    },
+    {
+     "n": "03",
+     "t": "Diagnosis &amp; plan",
+     "d": "We explain the diagnosis. By the second treatment your osteopath can usually tell you how many treatments are likely to be needed."
+    },
+    {
+     "n": "04",
+     "t": "After treatment",
+     "d": "You may feel a little sore or achy for up to 48 hours. Most people usually start feeling better after this."
+    }
+   ],
+   "team": [
+    "freta",
+    "emma",
+    "hafi",
+    "david",
+    "emre",
+    "zoe"
+   ],
+   "faqs": [
+    {
+     "q": "How far is the clinic from Burntwood?",
+     "a": "Lichfield Osteopathic Practice is at 30 Rotten Row, Lichfield WS13 6JB. From Burntwood it is about 4 miles, or roughly 15 minutes by car."
+    },
+    {
+     "q": "Is there parking?",
+     "a": "Yes. There is parking outside, and free parking at Tesco a few minutes’ walk away."
+    },
+    {
+     "q": "Do you have evening and Saturday appointments?",
+     "a": "Yes. We’re open Monday to Saturday, with evening appointments in the week and Saturday morning appointments. You can book online at any time."
+    },
+    {
+     "q": "Do I need a GP referral?",
+     "a": "No. You can book directly with us, with no need to see your GP first."
+    },
+    {
+     "q": "How much does it cost?",
+     "a": "An initial osteopathy consultation and treatment is £75 and a follow-up is £60. See our <a class=\"ex-underline-olive ex-w400\" href=\"/pricing/\">pricing page</a> for physiotherapy, massage and laser fees."
+    }
+   ],
+   "area": true,
+   "reviews": [
+    "What our <em class=\"sb-it\">patients say</em>",
+    "area"
+   ]
+  },
+  "villages": {
+   "name": "Whittington, Alrewas &amp; Fradley",
+   "short": "Lichfield",
+   "h1": "Osteopath near Whittington, Alrewas &amp; Fradley",
+   "lead": "Osteopathy, physiotherapy and sports massage for people in Whittington, Alrewas, Fradley and the surrounding villages, at Lichfield Osteopathic Practice.",
+   "heroImg": "osteo-freta",
+   "heroPos": "60% 35%",
+   "facts": [
+    {
+     "k": "From Whittington, Alrewas or Fradley",
+     "v": "10 to 15 mins",
+     "icon": "clock"
+    },
+    {
+     "k": "Clinic",
+     "v": "30 Rotten Row, Lichfield",
+     "icon": "pin"
+    },
+    {
+     "k": "Initial consultation",
+     "v": "£75",
+     "icon": "pound"
+    },
+    {
+     "k": "GP referral",
+     "v": "Not needed",
+     "icon": "check"
+    }
+   ],
+   "introTitle": "Treatment close to Whittington, Alrewas or Fradley",
+   "intro": [
+    "If you live in Whittington, Alrewas, Fradley or one of the nearby villages, our clinic at 30 Rotten Row in Lichfield is a short drive away. Lichfield Osteopathic Practice has been treating patients since 1983.",
+    "Our team of registered osteopaths, a physiotherapist and massage therapists can help with back and neck pain, sports injuries, joint problems and more. You can book online, with evening and Saturday appointments for people who work."
+   ],
+   "ticks": [
+    "Registered osteopaths, a physiotherapist and massage therapists",
+    "Evening and Saturday appointments",
+    "Parking outside, and free parking nearby"
+   ],
+   "introImg": "osteo-arm",
+   "introAlt": "An osteopath treating a patient at Lichfield Osteopathic Practice",
+   "sections": [
+    {
+     "id": "getting-here",
+     "title": "Getting here from the villages",
+     "paras": [
+      "Whittington is around 10 minutes away by car, and Alrewas and Fradley are a short drive along the A38. The clinic is at 30 Rotten Row, a few minutes’ walk from Lichfield city centre.",
+      "There is parking outside, and free parking at Tesco a few minutes’ walk away."
+     ]
+    },
+    {
+     "id": "treatments",
+     "title": "Treatments we offer",
+     "paras": [
+      "We offer <a class=\"ex-underline-olive ex-w400\" href=\"/osteopathy/\">osteopathy</a>, <a class=\"ex-underline-olive ex-w400\" href=\"/peadiatric-osteopathy/\">cranial and paediatric osteopathy</a>, <a class=\"ex-underline-olive ex-w400\" href=\"/physiotherapy/\">physiotherapy</a>, <a class=\"ex-underline-olive ex-w400\" href=\"/massage/\">sports and deep tissue massage</a>, <a class=\"ex-underline-olive ex-w400\" href=\"/acupuncture/\">acupuncture</a> and <a class=\"ex-underline-olive ex-w400\" href=\"/laser-therapy/\">laser therapy</a>, all at one clinic.",
+      "Not sure which is right for you? Call us on 01543 252673 and we’ll help you choose."
+     ]
+    },
+    {
+     "id": "why-lichfield",
+     "title": "A local practice since 1983",
+     "paras": [
+      "Lichfield Osteopathic Practice was established in 1983. Our osteopaths are registered with the General Osteopathic Council and our physiotherapist with the HCPC, and your first appointment includes a full assessment so we can explain what’s going on and agree a plan with you.",
+      "Evening and Saturday appointments make it easier to fit treatment around work, school or training."
+     ]
+    }
+   ],
+   "techniques": [],
+   "condsTitle": "What we can help with",
+   "condsLead": "Patients see us for a wide variety of problems. Not sure if we can help? Call us on 01543 252673 for a quick chat before you book.",
+   "conds": [
+    "Back pain",
+    "Shoulder &amp; neck pain",
+    "Headaches",
+    "Knee &amp; ankle pain",
+    "Sciatica",
+    "Sports injuries",
+    "Arthritis pain",
+    "Changes to posture in pregnancy"
+   ],
+   "steps": [
+    {
+     "n": "01",
+     "t": "Your case history",
+     "d": "Your first appointment starts with a detailed case history."
+    },
+    {
+     "n": "02",
+     "t": "Examination",
+     "d": "Careful observation and examination, using palpation (feel through touch) to find areas of restriction, strain and weakness."
+    },
+    {
+     "n": "03",
+     "t": "Diagnosis &amp; plan",
+     "d": "We explain the diagnosis. By the second treatment your osteopath can usually tell you how many treatments are likely to be needed."
+    },
+    {
+     "n": "04",
+     "t": "After treatment",
+     "d": "You may feel a little sore or achy for up to 48 hours. Most people usually start feeling better after this."
+    }
+   ],
+   "team": [
+    "freta",
+    "emma",
+    "hafi",
+    "david",
+    "emre",
+    "zoe"
+   ],
+   "faqs": [
+    {
+     "q": "How far is the clinic from Whittington, Alrewas or Fradley?",
+     "a": "Lichfield Osteopathic Practice is at 30 Rotten Row, Lichfield WS13 6JB. From Whittington, Alrewas or Fradley it is around 10 to 15 minutes by car."
+    },
+    {
+     "q": "Is there parking?",
+     "a": "Yes. There is parking outside, and free parking at Tesco a few minutes’ walk away."
+    },
+    {
+     "q": "Do you have evening and Saturday appointments?",
+     "a": "Yes. We’re open Monday to Saturday, with evening appointments in the week and Saturday morning appointments. You can book online at any time."
+    },
+    {
+     "q": "Do I need a GP referral?",
+     "a": "No. You can book directly with us, with no need to see your GP first."
+    },
+    {
+     "q": "How much does it cost?",
+     "a": "An initial osteopathy consultation and treatment is £75 and a follow-up is £60. See our <a class=\"ex-underline-olive ex-w400\" href=\"/pricing/\">pricing page</a> for physiotherapy, massage and laser fees."
+    }
+   ],
+   "area": true,
+   "reviews": [
+    "What our <em class=\"sb-it\">patients say</em>",
+    "area"
+   ]
+  },
+  "rugeley": {
+   "name": "Rugeley &amp; Armitage",
+   "short": "Lichfield",
+   "h1": "Osteopath near Rugeley &amp; Armitage",
+   "lead": "Osteopathy, physiotherapy and sports massage for people in Rugeley, Armitage and Handsacre, at Lichfield Osteopathic Practice.",
+   "heroImg": "osteo-freta",
+   "heroPos": "60% 35%",
+   "facts": [
+    {
+     "k": "From Rugeley or Armitage",
+     "v": "15 to 20 mins",
+     "icon": "clock"
+    },
+    {
+     "k": "Clinic",
+     "v": "30 Rotten Row, Lichfield",
+     "icon": "pin"
+    },
+    {
+     "k": "Initial consultation",
+     "v": "£75",
+     "icon": "pound"
+    },
+    {
+     "k": "GP referral",
+     "v": "Not needed",
+     "icon": "check"
+    }
+   ],
+   "introTitle": "Treatment close to Rugeley or Armitage",
+   "intro": [
+    "From Rugeley, Armitage or Handsacre, our clinic at 30 Rotten Row in Lichfield is a straightforward drive along the A51. Lichfield Osteopathic Practice has been treating patients since 1983.",
+    "Our team of registered osteopaths, a physiotherapist and massage therapists can help with back and neck pain, sports injuries, joint problems and more. You can book online, with evening and Saturday appointments for people who work."
+   ],
+   "ticks": [
+    "Registered osteopaths, a physiotherapist and massage therapists",
+    "Evening and Saturday appointments",
+    "Parking outside, and free parking nearby"
+   ],
+   "introImg": "osteo-arm",
+   "introAlt": "An osteopath treating a patient at Lichfield Osteopathic Practice",
+   "sections": [
+    {
+     "id": "getting-here",
+     "title": "Getting here from Rugeley and Armitage",
+     "paras": [
+      "Head south on the A51 towards Lichfield. The clinic is at 30 Rotten Row, a few minutes’ walk from Lichfield city centre.",
+      "There is parking outside, and free parking at Tesco a few minutes’ walk away."
+     ]
+    },
+    {
+     "id": "treatments",
+     "title": "Treatments we offer",
+     "paras": [
+      "We offer <a class=\"ex-underline-olive ex-w400\" href=\"/osteopathy/\">osteopathy</a>, <a class=\"ex-underline-olive ex-w400\" href=\"/peadiatric-osteopathy/\">cranial and paediatric osteopathy</a>, <a class=\"ex-underline-olive ex-w400\" href=\"/physiotherapy/\">physiotherapy</a>, <a class=\"ex-underline-olive ex-w400\" href=\"/massage/\">sports and deep tissue massage</a>, <a class=\"ex-underline-olive ex-w400\" href=\"/acupuncture/\">acupuncture</a> and <a class=\"ex-underline-olive ex-w400\" href=\"/laser-therapy/\">laser therapy</a>, all at one clinic.",
+      "Not sure which is right for you? Call us on 01543 252673 and we’ll help you choose."
+     ]
+    },
+    {
+     "id": "why-lichfield",
+     "title": "A local practice since 1983",
+     "paras": [
+      "Lichfield Osteopathic Practice was established in 1983. Our osteopaths are registered with the General Osteopathic Council and our physiotherapist with the HCPC, and your first appointment includes a full assessment so we can explain what’s going on and agree a plan with you.",
+      "Evening and Saturday appointments make it easier to fit treatment around work, school or training."
+     ]
+    }
+   ],
+   "techniques": [],
+   "condsTitle": "What we can help with",
+   "condsLead": "Patients see us for a wide variety of problems. Not sure if we can help? Call us on 01543 252673 for a quick chat before you book.",
+   "conds": [
+    "Back pain",
+    "Shoulder &amp; neck pain",
+    "Headaches",
+    "Knee &amp; ankle pain",
+    "Sciatica",
+    "Sports injuries",
+    "Arthritis pain",
+    "Changes to posture in pregnancy"
+   ],
+   "steps": [
+    {
+     "n": "01",
+     "t": "Your case history",
+     "d": "Your first appointment starts with a detailed case history."
+    },
+    {
+     "n": "02",
+     "t": "Examination",
+     "d": "Careful observation and examination, using palpation (feel through touch) to find areas of restriction, strain and weakness."
+    },
+    {
+     "n": "03",
+     "t": "Diagnosis &amp; plan",
+     "d": "We explain the diagnosis. By the second treatment your osteopath can usually tell you how many treatments are likely to be needed."
+    },
+    {
+     "n": "04",
+     "t": "After treatment",
+     "d": "You may feel a little sore or achy for up to 48 hours. Most people usually start feeling better after this."
+    }
+   ],
+   "team": [
+    "freta",
+    "emma",
+    "hafi",
+    "david",
+    "emre",
+    "zoe"
+   ],
+   "faqs": [
+    {
+     "q": "How far is the clinic from Rugeley or Armitage?",
+     "a": "Lichfield Osteopathic Practice is at 30 Rotten Row, Lichfield WS13 6JB. From Rugeley or Armitage it is around 15 to 20 minutes by car along the A51."
+    },
+    {
+     "q": "Is there parking?",
+     "a": "Yes. There is parking outside, and free parking at Tesco a few minutes’ walk away."
+    },
+    {
+     "q": "Do you have evening and Saturday appointments?",
+     "a": "Yes. We’re open Monday to Saturday, with evening appointments in the week and Saturday morning appointments. You can book online at any time."
+    },
+    {
+     "q": "Do I need a GP referral?",
+     "a": "No. You can book directly with us, with no need to see your GP first."
+    },
+    {
+     "q": "How much does it cost?",
+     "a": "An initial osteopathy consultation and treatment is £75 and a follow-up is £60. See our <a class=\"ex-underline-olive ex-w400\" href=\"/pricing/\">pricing page</a> for physiotherapy, massage and laser fees."
+    }
+   ],
+   "area": true,
+   "reviews": [
+    "What our <em class=\"sb-it\">patients say</em>",
+    "area"
+   ]
   }
  },
  "people": {

@@ -210,7 +210,7 @@
     const intro = secWith(els, /Our Clinics/);
     setT([intro], /Our Clinics/, 'Find Us');
     setT([intro], /^Find us in/, '30 Rotten Row, Lichfield');
-    TXT([intro])[0].settings.editor = P('A few minutes’ walk from Lichfield city centre. Our sister clinic, ' + A('https://exhaleosteopathy.co.uk/', 'Exhale Osteopathy') + ', is in Sutton Coldfield.');
+    TXT([intro])[0].settings.editor = P('A few minutes’ walk from Lichfield city centre. Our sister clinic, ' + A('https://exhaleosteopathy.co.uk/', 'Exhale Osteopathy') + ', is in Sutton Coldfield.' + (window.LOP_AREAS === false ? '' : ' We’re easy to reach from ' + R.AREAS.map(([u, t]) => A(u, t)).join(', ').replace(/, ([^,]*)$/, ' and $1') + '.'));
     const exh = els.find(s => H([s]).some(h => /^Exhale Osteopathy$/.test(h.settings.title)));
     if (exh) XF.remove(els, exh);
     const lop = els.find(s => H([s]).some(h => /^Lichfield Osteopathic Practice$/.test(h.settings.title)));
