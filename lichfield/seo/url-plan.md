@@ -111,3 +111,9 @@ settings and redirects be exported and imported.
 - [ ] Remove noindex/nofollow: untick Settings → Reading → "Discourage search engines", then check the robots meta on a few pages.
 - [ ] Submit the sitemap (`/sitemap_index.xml`) in Google Search Console.
 - [ ] Massage page: add 2 or 3 genuine Google reviews (massage or Zoe) to the hidden "What our patients say" section, then unhide it.
+
+## Speed settings (staging, 1 Dec 2026)
+- Elementor > Settings > Performance: Load Google Fonts Locally = on (no requests to fonts.googleapis.com).
+- SiteGround Optimizer > Frontend > CSS: Minify, Combine and Preload Combined CSS = on. Pages now load 2 stylesheets.
+- Customizer Additional CSS: phone header rule (logo 30px tall up to 480px) so the menu button no longer runs off 390-430px screens.
+- These settings carry over in a full-site migration; check they are still on after launch.
