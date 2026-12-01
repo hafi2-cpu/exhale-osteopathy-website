@@ -884,40 +884,40 @@
    "name": "Tamworth",
    "short": "Lichfield",
    "h1": "Osteopath near Tamworth",
-   "lead": "Osteopathy, physiotherapy and sports massage for people in Tamworth, at Lichfield Osteopathic Practice, about 20 minutes away by car.",
+   "lead": "Osteopathy, physiotherapy, sports massage and baby osteopathy for people in Tamworth. Our Lichfield clinic is about 20 minutes away by car, or 6 minutes by train to Lichfield Trent Valley.",
    "heroImg": "osteo-freta",
    "heroPos": "60% 35%",
    "facts": [
     {
-     "k": "From Tamworth",
+     "k": "By train from Tamworth",
+     "v": "About 6 mins",
+     "icon": "clock"
+    },
+    {
+     "k": "By car via the A51",
      "v": "About 20 mins",
      "icon": "clock"
     },
     {
-     "k": "Clinic",
-     "v": "30 Rotten Row, Lichfield",
-     "icon": "pin"
+     "k": "Rated on Google",
+     "v": "5.0 stars",
+     "icon": "check"
     },
     {
-     "k": "Initial consultation",
-     "v": "£75",
-     "icon": "pound"
-    },
-    {
-     "k": "GP referral",
-     "v": "Not needed",
+     "k": "Treating patients since",
+     "v": "1983",
      "icon": "check"
     }
    ],
    "introTitle": "Treatment close to Tamworth",
    "intro": [
-    "If you live or work in Tamworth, our clinic at 30 Rotten Row in Lichfield is a short drive along the A51. Lichfield Osteopathic Practice has been treating patients since 1983.",
-    "Our team of registered osteopaths, a physiotherapist and massage therapists can help with back and neck pain, sports injuries, joint problems and more. You can book online, with evening and Saturday appointments for people who work."
+    "Lichfield Osteopathic Practice has been treating patients since 1983, and Tamworth is one of our nearest towns: about 20 minutes by car along the A51, or around 6 minutes by train.",
+    "Osteopaths, a physiotherapist and massage therapists work together under one roof, so you can be assessed once and get the right treatment without being passed between clinics. Patients rate us 5.0 on Google."
    ],
    "ticks": [
-    "Registered osteopaths, a physiotherapist and massage therapists",
-    "Evening and Saturday appointments",
-    "Parking outside, and free parking nearby"
+    "Osteopathy, physiotherapy and massage in one clinic",
+    "Gentle osteopathy for babies and children",
+    "Open until 7pm on weekdays, with Saturday morning massage"
    ],
    "introImg": "osteo-arm",
    "introAlt": "An osteopath treating a patient at Lichfield Osteopathic Practice",
@@ -926,24 +926,34 @@
      "id": "getting-here",
      "title": "Getting here from Tamworth",
      "paras": [
-      "Head west out of Tamworth on the A51 towards Lichfield. The clinic is at 30 Rotten Row, a few minutes’ walk from Lichfield city centre.",
-      "There is parking outside, and free parking at Tesco a few minutes’ walk away."
+      "<strong>By car:</strong> take the A51 west out of Tamworth towards Lichfield, about 7 miles. The clinic is at 30 Rotten Row, a few minutes’ walk from the city centre, with parking outside and free parking at Tesco a few minutes’ walk away.",
+      "<strong>By train:</strong> trains from Tamworth reach Lichfield Trent Valley in about 6 minutes, with around two an hour. From Trent Valley it’s a five-minute taxi or bus ride into the city centre, or you can change for the short hop to Lichfield City station."
+     ]
+    },
+    {
+     "id": "why-tamworth-patients",
+     "title": "Why Tamworth patients choose us",
+     "paras": [
+      "<strong>One team, one place.</strong> Our osteopaths, physiotherapist and massage therapists work side by side and share your notes, so if you need a different kind of treatment we can arrange it in the same clinic.",
+      "<strong>Care for the whole family.</strong> We treat all ages, from <a class=\"ex-underline-olive ex-w400\" href=\"/peadiatric-osteopathy/\">babies and children</a> to people in later life, and offer <a class=\"ex-underline-olive ex-w400\" href=\"/massage/\">pregnancy massage</a> as well as osteopathy during pregnancy.",
+      "<strong>Clear prices, easy booking.</strong> An initial osteopathy consultation is £75 and a follow-up is £60. All our fees are on our <a class=\"ex-underline-olive ex-w400\" href=\"/pricing/\">pricing page</a>, you can book online at any time, and you don’t need a GP referral."
+     ]
+    },
+    {
+     "id": "what-we-help-with",
+     "title": "Problems we often help with",
+     "paras": [
+      "<strong>Driving and desk work.</strong> Long commutes on the A5, M42 and M6 Toll, and long days at a desk, often lead to <a class=\"ex-underline-olive ex-w400\" href=\"/back-pain/\">back pain</a>, <a class=\"ex-underline-olive ex-w400\" href=\"/neck-pain/\">neck pain</a> and headaches.",
+      "<strong>Physical jobs.</strong> Lifting, shift work and long hours on your feet can strain the back, hips and knees. We’ll treat the problem and give you practical advice for work.",
+      "<strong>Sport and exercise.</strong> Running, football, the gym or a day on the slopes: we see <a class=\"ex-underline-olive ex-w400\" href=\"/sports-injuries/\">sports injuries</a> of all kinds, with <a class=\"ex-underline-olive ex-w400\" href=\"/massage/\">sports massage</a> and <a class=\"ex-underline-olive ex-w400\" href=\"/physiotherapy/\">physiotherapy</a> to help you get back to it."
      ]
     },
     {
      "id": "treatments",
      "title": "Treatments for Tamworth patients",
      "paras": [
-      "We offer <a class=\"ex-underline-olive ex-w400\" href=\"/osteopathy/\">osteopathy</a>, <a class=\"ex-underline-olive ex-w400\" href=\"/peadiatric-osteopathy/\">cranial and paediatric osteopathy</a>, <a class=\"ex-underline-olive ex-w400\" href=\"/physiotherapy/\">physiotherapy</a>, <a class=\"ex-underline-olive ex-w400\" href=\"/massage/\">sports and deep tissue massage</a>, <a class=\"ex-underline-olive ex-w400\" href=\"/acupuncture/\">acupuncture</a> and <a class=\"ex-underline-olive ex-w400\" href=\"/laser-therapy/\">laser therapy</a>, all at one clinic.",
-      "Not sure which is right for you? Call us on 01543 252673 and we’ll help you choose."
-     ]
-    },
-    {
-     "id": "why-lichfield",
-     "title": "Why patients travel to us",
-     "paras": [
-      "Lichfield Osteopathic Practice was established in 1983. Our osteopaths are registered with the General Osteopathic Council and our physiotherapist with the HCPC, and your first appointment includes a full assessment so we can explain what’s going on and agree a plan with you.",
-      "Evening and Saturday appointments make it easier to fit treatment around work, school or training."
+      "<a class=\"ex-underline-olive ex-w400\" href=\"/osteopathy/\">Osteopathy</a> every weekday with our registered osteopaths. <a class=\"ex-underline-olive ex-w400\" href=\"/physiotherapy/\">Physiotherapy</a> with Emre on Tuesdays and Thursdays. <a class=\"ex-underline-olive ex-w400\" href=\"/massage/\">Sports and deep tissue massage</a> with Zoe on Wednesday evenings and Saturday mornings.",
+      "<a class=\"ex-underline-olive ex-w400\" href=\"/peadiatric-osteopathy/\">Baby and children’s osteopathy</a>, <a class=\"ex-underline-olive ex-w400\" href=\"/acupuncture/\">acupuncture</a> (included in your session at no extra charge) and <a class=\"ex-underline-olive ex-w400\" href=\"/laser-therapy/\">laser therapy</a> are available too. Not sure which to book? Call us on 01543 252673 and we’ll help you choose."
      ]
     }
    ],
@@ -993,15 +1003,23 @@
    "faqs": [
     {
      "q": "How far is the clinic from Tamworth?",
-     "a": "Lichfield Osteopathic Practice is at 30 Rotten Row, Lichfield WS13 6JB. From Tamworth it is about 7 miles, or roughly 20 minutes by car along the A51."
+     "a": "Lichfield Osteopathic Practice is at 30 Rotten Row, Lichfield WS13 6JB, about 7 miles from Tamworth. It’s roughly 20 minutes by car along the A51."
+    },
+    {
+     "q": "Can I get the train from Tamworth?",
+     "a": "Yes. Trains from Tamworth reach Lichfield Trent Valley in about 6 minutes, with around two an hour. From there it’s a five-minute taxi or bus ride into the city centre, or you can change for Lichfield City station."
     },
     {
      "q": "Is there parking?",
      "a": "Yes. There is parking outside, and free parking at Tesco a few minutes’ walk away."
     },
     {
-     "q": "Do you have evening and Saturday appointments?",
-     "a": "Yes. We’re open Monday to Saturday, with evening appointments in the week and Saturday morning appointments. You can book online at any time."
+     "q": "When can I come in?",
+     "a": "We’re open Monday to Friday from 9am to 7pm, with osteopathy every weekday, physiotherapy on Tuesdays and Thursdays, and massage on Wednesday evenings and Saturday mornings. You can book online at any time."
+    },
+    {
+     "q": "Do you treat babies and children?",
+     "a": "Yes. Our osteopaths treat all ages, from babies to people in later life, using gentle techniques for babies and children. See <a class=\"ex-underline-olive ex-w400\" href=\"/peadiatric-osteopathy/\">baby osteopathy</a> for more."
     },
     {
      "q": "Do I need a GP referral?",
@@ -1015,7 +1033,11 @@
    "area": true,
    "reviews": [
     "What our <em class=\"sb-it\">patients say</em>",
-    "area"
+    [
+     "shiraz",
+     "shabana",
+     "peter"
+    ]
    ]
   },
   "burntwood": {
@@ -1054,7 +1076,7 @@
    ],
    "ticks": [
     "Registered osteopaths, a physiotherapist and massage therapists",
-    "Evening and Saturday appointments",
+    "Open until 7pm on weekdays, with Saturday morning massage",
     "Parking outside, and free parking nearby"
    ],
    "introImg": "osteo-arm",
@@ -1138,8 +1160,8 @@
      "a": "Yes. There is parking outside, and free parking at Tesco a few minutes’ walk away."
     },
     {
-     "q": "Do you have evening and Saturday appointments?",
-     "a": "Yes. We’re open Monday to Saturday, with evening appointments in the week and Saturday morning appointments. You can book online at any time."
+     "q": "When can I come in?",
+     "a": "We’re open Monday to Friday from 9am to 7pm, with osteopathy every weekday, physiotherapy on Tuesdays and Thursdays, and massage on Wednesday evenings and Saturday mornings. You can book online at any time."
     },
     {
      "q": "Do I need a GP referral?",
@@ -1192,7 +1214,7 @@
    ],
    "ticks": [
     "Registered osteopaths, a physiotherapist and massage therapists",
-    "Evening and Saturday appointments",
+    "Open until 7pm on weekdays, with Saturday morning massage",
     "Parking outside, and free parking nearby"
    ],
    "introImg": "osteo-arm",
@@ -1276,8 +1298,8 @@
      "a": "Yes. There is parking outside, and free parking at Tesco a few minutes’ walk away."
     },
     {
-     "q": "Do you have evening and Saturday appointments?",
-     "a": "Yes. We’re open Monday to Saturday, with evening appointments in the week and Saturday morning appointments. You can book online at any time."
+     "q": "When can I come in?",
+     "a": "We’re open Monday to Friday from 9am to 7pm, with osteopathy every weekday, physiotherapy on Tuesdays and Thursdays, and massage on Wednesday evenings and Saturday mornings. You can book online at any time."
     },
     {
      "q": "Do I need a GP referral?",
@@ -1330,7 +1352,7 @@
    ],
    "ticks": [
     "Registered osteopaths, a physiotherapist and massage therapists",
-    "Evening and Saturday appointments",
+    "Open until 7pm on weekdays, with Saturday morning massage",
     "Parking outside, and free parking nearby"
    ],
    "introImg": "osteo-arm",
@@ -1414,8 +1436,8 @@
      "a": "Yes. There is parking outside, and free parking at Tesco a few minutes’ walk away."
     },
     {
-     "q": "Do you have evening and Saturday appointments?",
-     "a": "Yes. We’re open Monday to Saturday, with evening appointments in the week and Saturday morning appointments. You can book online at any time."
+     "q": "When can I come in?",
+     "a": "We’re open Monday to Friday from 9am to 7pm, with osteopathy every weekday, physiotherapy on Tuesdays and Thursdays, and massage on Wednesday evenings and Saturday mornings. You can book online at any time."
     },
     {
      "q": "Do I need a GP referral?",
