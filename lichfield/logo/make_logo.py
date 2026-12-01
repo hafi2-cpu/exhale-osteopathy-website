@@ -33,14 +33,32 @@ GLYPH = {'L': L, 'I': I, 'C': C, 'H': H, 'F': F, 'E': E, 'D': D}
 
 # ---- symbols that replace the first I (x = centre of the letter slot) ----
 def spire(cx):
-    """Lichfield Cathedral spire: a slender tower rising into a tall spire above the capitals."""
-    hw = 13
-    return (f'M{cx-hw},100 V30 L{cx},-40 L{cx+hw},30 V100 '     # tower and spire, one outline
-            f'M{cx},-40 V-54 M{cx-5},-48 H{cx+5}'), 2 * hw + W     # finial with a small cross
+    """Lichfield Cathedral spire: a slender tower rising into a spire above the capitals."""
+    hw = 8
+    return (f'M{cx-hw},100 V34 L{cx},-34 L{cx+hw},34 V100 '      # tower + spire
+            f'M{cx-hw},34 H{cx+hw} '                            # where tower meets spire
+            f'M{cx},-34 V-50'), 2 * hw + W                       # finial
 
 def person(cx):
     """A standing figure: the I as a body, with a head above it (like Exhale's seated figure)."""
     return f'M{cx},20 V100', W, (cx, -4, 13)                     # body, head circle (cx, cy, r)
+
+def figure(cx, kind):
+    """Variations on the standing figure. Returns (gold items, slot width, top of drawing)."""
+    st = lambda d: ('stroke', d)
+    if kind == 'person':      # original: body + head
+        return [st(f'M{cx},20 V100'), ('circle', (cx, -4, 13))], 26, -17
+    if kind == 'close':       # head sitting closer to the body, slightly smaller
+        return [st(f'M{cx},14 V100'), ('circle', (cx, 0, 10))], 26, -10
+    if kind == 'arms-up':     # arms raised in a stretch, head between them
+        return [st(f'M{cx},100 V30 M{cx-24},-8 L{cx},30 L{cx+24},-8'), ('circle', (cx, 2, 9))], 56, -12
+    if kind == 'arms-open':   # arms relaxed and open, welcoming
+        return [st(f'M{cx},20 V100 M{cx-22},64 L{cx},34 L{cx+22},64'), ('circle', (cx, -4, 13))], 52, -17
+    if kind == 'bend':        # a gentle side stretch: the body curves, the head follows
+        return [st(f'M{cx-4},100 C{cx-4},62 {cx+10},44 {cx+10},20'), ('circle', (cx + 10, -4, 13))], 34, -17
+    if kind == 'arch':        # hands meeting overhead, like Exhale's joined hands
+        return [st(f'M{cx},100 V34 M{cx},34 Q{cx-34},4 {cx},-36 Q{cx+34},4 {cx},34'), ('circle', (cx, 0, 9))], 40, -40
+    raise ValueError(kind)
 
 def spine(cx):
     """The I as a column of vertebrae."""
@@ -57,23 +75,29 @@ def wordmark(symbol):
     x, parts, gold, extra = 0.0, [], [], ''
     first_i = True
     for ch in word:
+        if ch == 'I' and not first_i and symbol.startswith('two'):
+            items, w, _ = figure(0, 'close'); items, w, _ = figure(x + w / 2, 'close')
+            gold.extend(items); x += w + GAP; continue
         if ch == 'I' and first_i and symbol != 'none':
             first_i = False
             if symbol == 'spire':
                 d, w = spire(x + 8 + S / 2 * 0); cxw = 2 * 8 + W
                 d, w = spire(x + w / 2)
                 gold.append(('stroke', d))
-            elif symbol == 'person':
-                d, w, head = person(x + 6)
-                w = 12
-                d, _, head = person(x + w / 2)
-                gold.append(('stroke', d)); gold.append(('circle', head))
+            elif symbol.split('+')[0] in ('person', 'close', 'arms-up', 'arms-open', 'arch', 'bend', 'two'):
+                k = {'two': 'person'}.get(symbol.split('+')[0], symbol.split('+')[0])
+                items, w, _ = figure(0, k)
+                items, w, _ = figure(x + w / 2, k)
+                gold.extend(items)
             elif symbol == 'spine':
                 d, w, h = spine(x + 11)
                 gold.append(('round', (d, h)))
             x += w + GAP
             continue
         d, w = GLYPH[ch](x)
+        if ch == 'E' and symbol.endswith('+bar'):   # Exhale-style gold top bar on the E
+            d = f'M{x+S},{S} V{100-S} H{x+56} M{x+S},50 H{x+50}'
+            gold.append(('stroke', f'M{x+56},{S} H{x}'))
         parts.append(d)
         x += w + GAP
     return ' '.join(parts), gold, x - GAP
@@ -99,7 +123,8 @@ def text_path(text, width, y_top, cap):
 
 def svg(symbol, ink, accent, bg=None, sub='OSTEOPATHIC PRACTICE'):
     letters, gold, width = wordmark(symbol)
-    top = -56 if symbol in ('spire', 'person') else -6
+    base = symbol.split('+')[0]
+    top = {'spire': -56, 'person': -20, 'close': -14, 'arms-up': -16, 'arms-open': -20, 'arch': -44, 'bend': -20, 'two': -20}.get(base, -6)
     sub_top, sub_cap = 128, 22
     sp, _ = text_path(sub, width, sub_top, sub_cap)
     pad = 6
@@ -124,7 +149,7 @@ def svg(symbol, ink, accent, bg=None, sub='OSTEOPATHIC PRACTICE'):
 COL = {'dark': ('#2B2A1D', '#949366'), 'light': ('#FFFFFF', '#C3C18E')}
 if __name__ == '__main__':
     import cairosvg
-    for sym in ('spire', 'person', 'spine'):
+    for sym in sys.argv[1:] or ('spire', 'person', 'spine'):
         for mode, (ink, acc) in COL.items():
             s = svg(sym, ink, acc)
             p = os.path.join(OUT, f'lop-logo-{sym}-{mode}.svg'); open(p, 'w').write(s)
