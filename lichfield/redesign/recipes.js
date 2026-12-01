@@ -13,7 +13,7 @@
   const TEAM = [
     ['freta', 'Freta Teklesenbet', 'Registered Osteopath'], ['emma', 'Emma Thompson', 'Registered Osteopath'],
     ['hafi', 'Hafi Rahman', 'Registered Osteopath'], ['david', 'David Brown', 'Registered Osteopath'],
-    ['emre', 'Emre Tosun', 'Physiotherapist'], ['zoe', 'Zoe Goodwin', 'Sports Massage Therapist']];
+    ['emre', 'Emre Tosun', 'Registered Physiotherapist'], ['zoe', 'Zoe Goodwin', 'Sports Massage Therapist']];
   const HREF = { freta: '/freta-teklesenbet/', emma: '/emma-thompson/', hafi: '/hafi-rahman/', david: '/david-brown/', emre: '/emre-tosun/', zoe: '/zoe-goodwin/' };
   R.TEAM = TEAM; R.HREF = HREF;
 

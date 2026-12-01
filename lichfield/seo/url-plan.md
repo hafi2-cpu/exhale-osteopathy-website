@@ -29,7 +29,7 @@ or gets a 301 to the closest page.
 | `/physiotherapy/` | Physiotherapy in Lichfield \| Lichfield Osteopathic Practice |
 | `/acupuncture/` | Acupuncture in Lichfield \| Lichfield Osteopathic Practice |
 | `/laser-therapy/` | Laser Therapy in Lichfield \| Lichfield Osteopathic Practice |
-| `/emre-tosun/` | Emre Tosun, Physiotherapist \| Lichfield Osteopathic Practice |
+| `/emre-tosun/` | Emre Tosun, Registered Physiotherapist \| Lichfield Osteopathic Practice |
 | `/back-pain/` and the other 10 condition pages | <Condition> Treatment in Lichfield \| Lichfield Osteopathic Practice |
 
 Note: `/about/` was a 404 on the live site, so it needs no redirect.
