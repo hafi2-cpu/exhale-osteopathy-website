@@ -290,8 +290,8 @@
   "massage": {
    "name": "Sports & Deep Tissue Massage",
    "short": "massage",
-   "h1": "Sports &amp; Deep Tissue Massage in Lichfield",
-   "lead": "Clinical sports and deep tissue massage from a physiotherapist and a qualified sports massage therapist, to ease muscle tension, improve mobility and support your recovery.",
+   "h1": "Massage in Lichfield",
+   "lead": "Sports massage, deep tissue massage and pregnancy massage at 30 Rotten Row in Lichfield city centre, given by qualified clinicians to ease muscle tension, improve mobility and support your recovery.",
    "heroImg": "massage-zoe",
    "heroPos": "50% 45%",
    "facts": [
@@ -312,19 +312,19 @@
     },
     {
      "k": "Therapists",
-     "v": "Zoe &amp; Emre",
+     "v": "Zoe, Emre &amp; Hafi",
      "icon": "user"
     }
    ],
-   "introTitle": "Clinical massage in Lichfield, not a spa",
+   "introTitle": "Massage that gets results, from qualified therapists",
    "intro": [
-    "Our massage is a clinical treatment, given in an osteopathic practice by therapists trained in how muscles, joints and injuries behave. It uses firmer pressure and targeted techniques to work into the deeper layers of muscle and connective tissue.",
-    "It suits active people, those with physically demanding jobs, and anyone with persistent tightness or muscle discomfort. Treatments are always tailored to you, with pressure adjusted so the work is effective but controlled."
+    "We offer sports massage, deep tissue massage and pregnancy massage at 30 Rotten Row, in Lichfield city centre. Every massage is a clinical treatment, given in an osteopathic practice by qualified therapists who understand how muscles, joints and injuries behave, so it is focused on your symptoms rather than a spa-style massage.",
+    "It suits active people, those with physically demanding jobs, and anyone with persistent tightness or muscle discomfort. Treatments are always tailored to you, with pressure adjusted so the work is effective but controlled. Patients visit us from across the area, including Tamworth, Burntwood, Whittington, Shenstone and Fradley."
    ],
    "ticks": [
-    "Given by a physiotherapist and a Level 4 sports massage therapist",
+    "Sports massage from a Level 4 therapist and a physiotherapist",
     "30, 60 or 90 minute sessions",
-    "Sports, deep tissue or pregnancy massage"
+    "Evening and Saturday appointments"
    ],
    "introImg": "massage-stock",
    "introAlt": "A deep tissue massage of the upper back",
@@ -333,8 +333,8 @@
      "id": "therapists",
      "title": "Your massage therapists",
      "paras": [
-      "<a class=\"ex-underline-olive ex-w400\" href=\"/zoe-goodwin/\">Zoe Goodwin</a> is a Level 4 qualified sports massage therapist with a degree in Sport, Exercise and Health Science, and is currently studying for an MSc in Physiotherapy. Zoe is at Lichfield on Wednesdays from 4pm to 8pm and on Saturdays from 8am to 12pm, so you can book a massage after work or at the weekend.",
-      "<a class=\"ex-underline-olive ex-w400\" href=\"/emre-tosun/\">Emre Tosun</a> is an HCPC-registered physiotherapist who is also a qualified sports massage therapist and personal trainer. He is in clinic on Tuesdays and Thursdays. His massage draws on his physiotherapy training, and he can combine it with stretching, cupping and exercise advice where that suits you."
+      "<a class=\"ex-underline-olive ex-w400\" href=\"/zoe-goodwin/\">Zoe Goodwin</a> is our main massage therapist in Lichfield. She is a Level 4 qualified sports massage therapist with a degree in Sport, Exercise and Health Science, and is currently studying for an MSc in Physiotherapy. Zoe is in clinic on Wednesdays from 4pm to 8pm and on Saturdays from 8am to 12pm, so you can book a massage after work or at the weekend.",
+      "<a class=\"ex-underline-olive ex-w400\" href=\"/emre-tosun/\">Emre Tosun</a> is an HCPC-registered physiotherapist who is also a qualified sports massage therapist and personal trainer. He is in Lichfield on Tuesdays and Thursdays. His massage draws on his physiotherapy training, and he can combine it with stretching, cupping and exercise advice where that suits you."
      ]
     },
     {
@@ -343,6 +343,14 @@
      "paras": [
       "Sports massage focuses on the muscles you use in training and competition, to help you prepare, recover and keep moving well. Deep tissue massage works more slowly into the deeper layers of muscle to ease long-standing tightness.",
       "Many treatments use a mix of both. Your therapist will talk through your symptoms and goals and choose the approach that suits you."
+     ]
+    },
+    {
+     "id": "pregnancy-massage",
+     "title": "Pregnancy massage in Lichfield",
+     "paras": [
+      "Pregnancy massage is adapted to you and your stage of pregnancy, with careful positioning and support so you can lie comfortably. It is given in Lichfield by <a class=\"ex-underline-olive ex-w400\" href=\"/hafi-rahman/\">Hafi Rahman</a>, a registered osteopath with a special interest in pregnancy, on Fridays.",
+      "Hafi also offers <a class=\"ex-underline-olive ex-w400\" href=\"https://exhaleosteopathy.co.uk/pregnancy-massage\">pregnancy massage at our sister clinic in Sutton Coldfield</a>, if another day suits you better."
      ]
     },
     {
@@ -390,7 +398,8 @@
    ],
    "team": [
     "zoe",
-    "emre"
+    "emre",
+    "hafi"
    ],
    "faqs": [
     {
@@ -399,7 +408,7 @@
     },
     {
      "q": "Who gives the massage?",
-     "a": "Zoe Goodwin, our Level 4 sports massage therapist, or Emre Tosun, our physiotherapist, who is also a qualified sports massage therapist. Zoe is in clinic on Wednesday evenings and Saturday mornings, and Emre on Tuesdays and Thursdays."
+     "a": "Zoe Goodwin, our Level 4 sports massage therapist, is our main massage therapist in Lichfield, on Wednesdays from 4pm to 8pm and Saturdays from 8am to 12pm. Emre Tosun, our physiotherapist and a qualified sports massage therapist, is here on Tuesdays and Thursdays. Pregnancy massage is given by Hafi Rahman on Fridays."
     },
     {
      "q": "How firm is the pressure?",
@@ -411,7 +420,7 @@
     },
     {
      "q": "Do you offer pregnancy massage?",
-     "a": "Yes. You can choose sports, deep tissue or pregnancy massage. Call us on 01543 252673 if you'd like to check which session suits you."
+     "a": "Yes. Pregnancy massage is given in Lichfield by Hafi Rahman, a registered osteopath, on Fridays. Hafi also offers pregnancy massage at our sister clinic, <a href=\"https://exhaleosteopathy.co.uk/pregnancy-massage\">Exhale Osteopathy in Sutton Coldfield</a>."
     }
    ]
   },

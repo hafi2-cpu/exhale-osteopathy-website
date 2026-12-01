@@ -106,3 +106,8 @@ settings and redirects be exported and imported.
 - Alt text is set on every photo in the media library.
 - Checked on all 31 pages: one H1 each, no broken internal links, and still noindex.
 - The homepage keeps the live site's "osteopathy for all ages, open 6 days a week" wording, with keyword links to the treatment and condition pages.
+
+## Launch notes (added 1 Dec 2026)
+- [ ] Remove noindex/nofollow: untick Settings → Reading → "Discourage search engines", then check the robots meta on a few pages.
+- [ ] Submit the sitemap (`/sitemap_index.xml`) in Google Search Console.
+- [ ] Massage page: add 2 or 3 genuine Google reviews (massage or Zoe) to the hidden "What our patients say" section, then unhide it.

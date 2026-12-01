@@ -73,6 +73,7 @@
       const hs = H([c]); hs[0].settings.title = esc(p.name); if (hs[0].settings.link) hs[0].settings.link.url = href; hs[1].settings.title = esc(p.role);
       const t = TXT([c]); if (t.length > 1) t[0].settings.editor = '<p>' + esc(p.lead.split(/(?<=\.)\s/)[0]) + '</p>';
       if (c.settings.link) c.settings.link.url = href;
+      t.forEach(x => { x.settings.editor = x.settings.editor.replace(/href="[^"]*"/g, 'href="' + href + '"'); });   // "View profile" goes to this person
       return c;
     });
   };
@@ -172,8 +173,17 @@
     const ts = one(els, cls(/ex-teamsec/));
     H([ts])[1].settings.title = s.team.length > 1 ? 'Your ' + esc(short) + ' team' : 'Your ' + esc(short) + ' practitioner';
     R.perso(one([ts], cls(/ex-team3/)), s.team);
-    // no genuine Lichfield reviews yet
-    XF.remove(els, one(els, cls(/ex-rv/)));
+    // no genuine Lichfield reviews yet; the massage page keeps a hidden placeholder to drop them into
+    const rv = one(els, cls(/ex-rv/));
+    if (key === 'massage') {
+      Object.assign(rv.settings, { hide_desktop: 'hidden-desktop', hide_tablet_extra: 'hidden-tablet_extra', hide_tablet: 'hidden-tablet', hide_mobile: 'hidden-mobile', _element_id: 'reviews' });
+      H([rv])[1].settings.title = 'What our patients say';
+      XF.all([rv], e => e.widgetType === 'html' && /gbadge/.test(e.settings.html || '')).forEach(x => { x.e.settings.html = '<!-- TODO: add 2 or 3 genuine Google reviews about massage or Zoe, then show this section (Advanced > Responsive: untick Hide). -->'; });
+      XF.all([rv], cls(/ex-rvcard/)).forEach(({ e: card }) => {
+        TXT([card]).forEach(t => { t.settings.editor = '<p>[Review text: paste a genuine Google review here]</p>'; });
+        const hs = H([card]); if (hs.length > 1) hs[hs.length - 1].settings.title = '[Name, initial]';
+      });
+    } else XF.remove(els, rv);
     // FAQs
     const fq = one(els, id('faqs'));
     if (s.faqs && s.faqs.length) { H([fq])[1].settings.title = 'Your ' + esc(short) + ' questions, answered'; R.faqs(W([fq], 'nested-accordion')[0], s.faqs); }
@@ -287,7 +297,7 @@
     hh[1].settings.title = esc(p.role); hh[2].settings.title = name; hh[3].settings.title = esc(p.reg);
     TXT([hero])[0].settings.editor = '<p>' + esc(p.lead) + '</p>';
     one([hero], e => e.widgetType === 'html' && /ex-ticks/.test(e.settings.html)).settings.html = R.ticks(p.creds).replace('class="ex-ticks"', 'class="ex-ticks ex-ticks--dark"');
-    const bt = W([hero], 'button'); if (bt[0]) bt[0].settings.text = 'Book with ' + first;
+    const bt = W([hero], 'button'); if (bt[0]) { bt[0].settings.text = 'Book with ' + first; bt[0].settings.link = Object.assign({}, bt[0].settings.link, { url: XF.BOOK, is_external: 'on' }); }
     one([hero], e => e.widgetType === 'html' && /<picture/.test(e.settings.html)).settings.html = R.heroPic(p.portrait || key, 'center top', 'Portrait of ' + lc(p.name));
     one([hero], e => e.widgetType === 'html' && /ex-floatcard/.test(e.settings.html)).settings.html =
       '<div class="ex-floatcard ex-floatcard--prof"><span class="ex-fc-k">In clinic at</span><span class="ex-fc-b">30 Rotten Row, Lichfield</span><span class="ex-fc-t">' + DAYS[key] + '</span></div>';

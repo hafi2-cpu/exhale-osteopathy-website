@@ -393,7 +393,7 @@
    "first": "Zoe",
    "role": "Sports Massage Therapist",
    "reg": "Level 4 Sports Massage Therapist · BSc Sport, Exercise and Health Science",
-   "lead": "Zoe has a strong passion for helping people move better, feel better and recover well, whether from training, injury, muscle tension or the general stresses of everyday life.",
+   "lead": "Zoe is our main massage therapist in Lichfield: a Level 4 sports massage therapist with a degree in Sport, Exercise and Health Science, currently studying for an MSc in Physiotherapy. She is in clinic on Wednesdays from 4pm to 8pm and Saturdays from 8am to 12pm.",
    "creds": [
     "Level 4 qualified Sports Massage Therapist",
     "Degree in Sport, Exercise and Health Science",
@@ -408,11 +408,11 @@
     },
     {
      "k": "At Lichfield",
-     "v": "Wednesday & Saturday"
+     "v": "Wed 4pm to 8pm · Sat 8am to 12pm"
     },
     {
      "k": "Massage",
-     "v": "Sports, deep tissue, pregnancy"
+     "v": "Sports and deep tissue"
     },
     {
      "k": "Studying",
@@ -422,6 +422,7 @@
    "aboutTitle": "Helping you move better, feel better and recover well",
    "bio": [
     "I'm Zoe, a Level 4 qualified Sports Massage Therapist with a degree in Sport, Exercise and Health Science, and I am currently studying for an MSc in Physiotherapy.",
+    "I'm in clinic at Lichfield on Wednesdays from 4pm to 8pm and on Saturdays from 8am to 12pm, so you can fit a massage in after work or at the weekend.",
     "I have a strong passion for helping people move better, feel better and recover well, whether that's from training, injury, muscle tension or the general stresses of everyday life.",
     "I enjoy working with a variety of clients and tailoring treatments to suit each individual's needs and goals."
    ],

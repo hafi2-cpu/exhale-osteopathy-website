@@ -17,7 +17,17 @@
   R.TEAM = TEAM; R.HREF = HREF;
 
   // Fill a person card (linked container) with one of the Lichfield team
-  const fillPerson = (card, [k, name, role]) => {
+  // Short bios and days for the team cards on the homepage and Meet the Team
+  const BIO = {
+    freta: 'Registered osteopath with a Master’s in Osteopathic Medicine. Mon, Tue, Wed and Fri.',
+    emma: 'Registered osteopath and sports massage therapist since 2010. Mondays.',
+    hafi: 'Registered osteopath, sports therapist and acupuncturist. Fridays.',
+    david: 'Registered osteopath here since 2003, with an interest in sports injuries. Thursdays.',
+    emre: 'HCPC-registered physiotherapist and sports massage therapist. Tue and Thu.',
+    zoe: 'Level 4 sports massage therapist, studying for an MSc in Physiotherapy. Wed 4pm to 8pm, Sat 8am to 12pm.'
+  };
+  R.BIO = BIO;
+  const fillPerson = (card, [k, name, role], withBio) => {
     card.settings.link = Object.assign({}, card.settings.link, { url: HREF[k] });
     const im = XF.all([card], e => e.widgetType === 'image')[0];
     if (im) im.e.settings.image = Object.assign({}, im.e.settings.image, XF.img(k), { alt: name });
@@ -26,14 +36,24 @@
     const roleH = hs[hs.indexOf(nameH) + 1];
     if (nameH) nameH.settings.title = name;
     if (roleH && !/profile/i.test(roleH.settings.title)) roleH.settings.title = role;
+    if (withBio && roleH) {
+      const bio = XF.clone(roleH);
+      bio.settings.title = BIO[k]; bio.settings.header_size = 'p';
+      Object.assign(bio.settings, { typography_typography: 'custom', typography_text_transform: 'none', typography_letter_spacing: { unit: 'px', size: 0, sizes: [] },
+        typography_font_size: { unit: 'px', size: 13, sizes: [] }, typography_font_weight: '400', typography_line_height: { unit: 'em', size: 1.45, sizes: [] }, _margin: { unit: 'px', top: '6', right: '0', bottom: '0', left: '0', isLinked: false } });
+      delete bio.settings.__globals__;
+      const holder = XF.all([card], e => (e.elements || []).includes(roleH))[0];
+      const list = holder ? holder.e.elements : null;
+      if (list) list.splice(list.indexOf(roleH) + 1, 0, bio);
+    }
     return card;
   };
   // Replace a run of person cards (siblings) with the given people, cloning the first as the pattern
-  const rebuildPeople = (els, people) => {
+  const rebuildPeople = (els, people, withBio) => {
     const cards = XF.all(els, e => e.elType === 'container' && /^\/(hafi-rahman|freta-teklesenbet|emma-thompson|zoe-goodwin|emre-tosun|david-brown)\/$/.test(XF.linkOf(e) || ''));
     const parent = cards[0].arr; const at = parent.indexOf(cards[0].e); const pattern = cards[0].e;
     cards.forEach(c => { const i = c.arr.indexOf(c.e); if (i >= 0) c.arr.splice(i, 1); });
-    parent.splice(at, 0, ...people.map(p => fillPerson(XF.clone(pattern), p)));
+    parent.splice(at, 0, ...people.map(p => fillPerson(XF.clone(pattern), p, withBio)));
     return parent;
   };
   R.rebuildPeople = rebuildPeople;
@@ -80,7 +100,7 @@
     }
     tryT(els, /^Osteopathy, physiotherapy, massage and more, all under one roof/, 'Osteopathy, physiotherapy and sports massage in Lichfield, all under one roof at 30 Rotten Row.');
     // Team
-    rebuildPeople(els, TEAM);
+    rebuildPeople(els, TEAM, true);
     const teamGrid = XF.one(els, e => e.elType === 'container' && (e.elements || []).some(c => XF.linkOf(c) === '/freta-teklesenbet/')).e;
     if (teamGrid.settings.container_type === 'grid') {
       teamGrid.settings.grid_columns_grid = { unit: 'fr', size: 6, sizes: [] };

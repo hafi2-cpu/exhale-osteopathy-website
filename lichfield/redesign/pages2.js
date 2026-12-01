@@ -99,7 +99,7 @@
     const team = one(src, id('team'));
     setT([team], /^Registered clinicians/, 'The people who’ll look after you');
     TXT([team])[0].settings.editor = P('Four registered osteopaths, a physiotherapist and a sports massage therapist, all at 30 Rotten Row, Lichfield.');
-    R.rebuildPeople([team], R.TEAM);
+    R.rebuildPeople([team], R.TEAM, true);
     els.push(team);
     // our week: dark info cards, one per day
     const steps = XF.clone(one(src, cls(/ex-steps/)));
