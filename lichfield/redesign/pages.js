@@ -22,8 +22,12 @@
   R.glance = (facts) => '<ul class="sb-glance" aria-label="At a glance">' + facts.map(f =>
     '<li><span class="sb-gl-ic"><svg viewBox="0 0 32 32" aria-hidden="true">' + (SVG[f.icon] || SVG.check) + '</svg></span><span class="sb-gl-tx"><strong>' + esc(f.v) + '</strong><span>' + esc(f.k) + '</span></span></li>').join('') + '</ul>';
   R.fig = (k, alt) => '<figure class="ex-split-fig"><img src="' + XF.url(k) + '" alt="' + esc(alt || '') + '" loading="lazy" decoding="async"></figure>';
-  R.heroPic = (k, pos, alt) => '<picture class="ex-hp"><img src="' + XF.url(k) + '" sizes="100vw" alt="' + esc(alt || '') + '"' + (pos ? ' style="object-position:' + pos + ' !important"' : '') + ' fetchpriority="high" loading="eager" decoding="async"></picture>';
-  R.preload = (k) => '<link rel="preload" as="image" href="' + XF.url(k) + '" fetchpriority="high" class="ex-hero-preload">';
+  R.heroPic = (k, pos, alt) => { const u = XF.url(k), m = XF.mob(u);
+    return '<picture class="ex-hp">' + (m ? '<source media="(max-width:767px)" srcset="' + m + '">' : '') + '<img src="' + u + '" sizes="100vw" alt="' + esc(alt || '') + '"' + (pos ? ' style="object-position:' + pos + ' !important"' : '') + ' fetchpriority="high" loading="eager" decoding="async"></picture>'; };
+  R.preload = (k) => { const u = XF.url(k), m = XF.mob(u);
+    return m ? '<link rel="preload" as="image" href="' + m + '" media="(max-width:767px)" fetchpriority="high" class="ex-hero-preload"><link rel="preload" as="image" href="' + u + '" media="(min-width:768px)" fetchpriority="high">'
+      : '<link rel="preload" as="image" href="' + u + '" fetchpriority="high" class="ex-hero-preload">'; };
+
   R.ticks = (list) => '<ul class="ex-ticks">' + list.map(t => '<li>' + esc(t) + '</li>').join('') + '</ul>';
   R.toc = (items) => '<nav class="sb-faqnav ex-toc" aria-label="On this page"><span class="ex-toc-t">On this page</span>' + items.map(([t, h]) => '<a href="' + h + '">' + esc(t) + '</a>').join('') + '</nav>';
   const CONDURL = [[/back|postur/i, '/back-pain/'], [/neck/i, '/neck-pain/'], [/shoulder/i, '/shoulder-pain/'], [/hip/i, '/hip-pain/'], [/knee/i, '/knee-pain/'],

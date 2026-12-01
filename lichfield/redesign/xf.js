@@ -139,10 +139,17 @@
     return 'hands-deep';
   };
 
+  // Phone-sized copies (WordPress's 768px size), filled in by the runner: full url -> small url
+  XF.mob = (u) => (window.LOP_MOBILE || {})[u];
   XF.htmlImgs = (h) => {
     const sw = (u) => { const b = XF.exBase(u); return EM()[b] ? EM()[b][1] : u; };
     h = h.replace(/(?:https:\/\/(?:www\.)?exhaleosteopathy\.co\.uk)?\/wp-content\/uploads\/[^"'\s,)]+\.(?:jpe?g|png|webp)/gi, (u) => /exhale-(gosc|io|hcpc|appi)|logo/.test(u) ? u : sw(u));
     if (/hafir63|lichfield-osteopaths/.test(h)) h = h.replace(/\s(srcset|imagesrcset)="[^"]*"/g, '').replace(/<source[^>]*>/g, '');
+    // hero preloads: phones preload the 768px copy, larger screens the full one
+    h = h.replace(/<link rel="preload" as="image" href="([^"]+)"([^>]*)>/, (m, src, rest) => XF.mob(src) && !/media=/.test(rest)
+      ? '<link rel="preload" as="image" href="' + XF.mob(src) + '" media="(max-width:767px)"' + rest + '><link rel="preload" as="image" href="' + src + '" media="(min-width:768px)" fetchpriority="high">' : m);
+    // hero pictures: phones get the 768px copy
+    h = h.replace(/(<picture[^>]*>)(\s*<img[^>]*src="([^"]+)")/, (m, p, rest, src) => XF.mob(src) ? p + '<source media="(max-width:767px)" srcset="' + XF.mob(src) + '">' + rest : m);
     return h;
   };
 

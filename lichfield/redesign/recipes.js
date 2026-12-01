@@ -72,7 +72,7 @@
   /* ================= HOME ================= */
   R.home = () => {
     const els = XF.base(XF.src('p11'));
-    htmlW(els, /<picture/).settings.html = '<picture><img src="' + XF.url('hero') + '" sizes="100vw" alt="Hands-on treatment at Lichfield Osteopathic Practice" style="object-position:50% 40% !important" fetchpriority="high" loading="eager" decoding="async"></picture>';
+    htmlW(els, /<picture/).settings.html = R.heroPic('hero', '50% 40%', 'Hands-on treatment at Lichfield Osteopathic Practice').replace('<picture class="ex-hp">', '<picture>');
     T(els, /^Family osteopaths in Sutton/i, 'Osteopathy, physiotherapy &amp; sports massage in Lichfield');
     T(els, /^Move freely/, 'Move freely. Live well. <em class="sb-it">Feel like you again.</em>');
     T(els, /At Exhale we look beyond/, '<p>Welcome to Lichfield Osteopathic Practice, established in 1983. Our registered osteopaths, physiotherapist and sports massage therapist offer a truly holistic approach to health, for all ages from birth to seniority.</p>');
@@ -120,7 +120,8 @@
     const els = XF.base(XF.src('t127'));
     // preload the Lichfield hero on the homepage; fonts come from Elementor
     const pre = htmlW(els, /createElement\("link"\)/);
-    pre.settings.html = '<script>(function(){if(location.pathname!=="/")return;var l=document.createElement("link");l.rel="preload";l.as="image";l.setAttribute("fetchpriority","high");l.href="' + XF.url('hero') + '";document.head.appendChild(l)})();</script>';
+    const heroM = XF.mob(XF.url('hero')) || XF.url('hero');
+    pre.settings.html = '<script>(function(){if(location.pathname!=="/")return;var l=document.createElement("link");l.rel="preload";l.as="image";l.setAttribute("fetchpriority","high");l.href=window.innerWidth<768?"' + heroM + '":"' + XF.url('hero') + '";document.head.appendChild(l)})();</script>';
     XF.all(els, e => e.widgetType === 'html' && /ex-font-preload/.test(e.settings.html || '')).forEach(x => XF.remove(els, x.e));
     const ren = (from, to) => XF.all(els, e => e.widgetType === 'heading' && e.settings.title === from).forEach(x => x.e.settings.title = to);
     ren('About Exhale', 'About Us'); ren('Our story, values and clinics', 'Our story, team and clinic');
