@@ -205,6 +205,8 @@
     const bb = one(els, id('book'));
     H([bb])[1].settings.title = 'Book your ' + esc(short) + ' appointment today';
     XF.all([bb], e => e.widgetType === 'html').forEach(x => { x.e.settings.html = x.e.settings.html.replace(/whether osteopathy is right/g, 'whether ' + esc(short) + ' is right'); });
+    // Exhale's 'Coming from Birmingham?' pointer (its link is already dropped) does not apply here
+    XF.all(els, e => e.widgetType === 'text-editor' && /Birmingham/.test(e.settings.editor || '')).forEach(x => { x.e.settings.editor = x.e.settings.editor.replace(/\s*(<a[^>]*>)?Coming from Birmingham\?[^<]*(<\/a>)?[^<.]*(<a[^>]*>[^<]*<\/a>)?\.?/g, ''); });
     return els;
   };
 
