@@ -132,3 +132,9 @@ settings and redirects be exported and imported.
 - Also then: add Tamworth, Burntwood, Whittington, Alrewas, Fradley, Shenstone, Rugeley and Armitage as service areas on the Google Business Profile.
 - Drive times on the pages are approximate ("about 20 minutes"); check them before publishing.
 - Shenstone is covered by Lichfield (villages page), not Exhale (decided 1 Dec 2026).
+
+## Site check (1 Dec 2026)
+- 36 pages checked at 390, 768, 1024 and 1366px: nothing wider than the screen, all 35 internal links and 136 images load, one H1 per page, no placeholder text or em dashes.
+- The phone team cards are a deliberate swipe row (next card peeks in).
+- WordPress "Sample Page" (id 2) set to Draft; it drops out of the sitemap when Rank Math refreshes its sitemap cache.
+- The 404 page is the theme's plain default ("The page can't be found"). Optional: a branded 404 with links to treatments, booking and contact.
