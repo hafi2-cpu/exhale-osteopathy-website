@@ -24,7 +24,7 @@
     emma: 'Registered osteopath and sports massage therapist since 2010. Mondays.',
     hafi: 'Registered osteopath, sports therapist and acupuncturist. Fridays.',
     david: 'Registered osteopath here since 2003, with an interest in sports injuries. Thursdays.',
-    emre: 'HCPC-registered physiotherapist and sports massage therapist. Tue and Thu.',
+    emre: 'HCPC-registered physiotherapist and sports massage therapist. Tue, Thu and Sat.',
     zoe: 'Level 4 sports massage therapist, studying for an MSc in Physiotherapy. Wed 4pm to 8pm, Sat 8am to 12pm.'
   };
   R.BIO = BIO;

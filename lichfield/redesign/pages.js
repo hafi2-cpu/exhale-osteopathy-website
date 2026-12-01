@@ -296,7 +296,7 @@
   };
 
   /* ================= PRACTITIONER PROFILE ================= */
-  const DAYS = { freta: 'Mon · Tue · Wed · Fri', emma: 'Monday', hafi: 'Friday', david: 'Thursday', zoe: 'Wed evening · Sat morning', emre: 'Tue · Thu' };
+  const DAYS = { freta: 'Mon · Tue · Wed · Fri', emma: 'Monday', hafi: 'Friday', david: 'Thursday', zoe: 'Wed evening · Sat morning', emre: 'Tue · Thu · Sat' };
   const TURL = { osteo: ['Osteopathy', '/osteopathy/'], paediatric: ['Cranial &amp; Paediatric Osteopathy', '/peadiatric-osteopathy/'], massage: ['Sports &amp; Deep Tissue Massage', '/massage/'],
     physio: ['Physiotherapy', '/physiotherapy/'], acupuncture: ['Acupuncture', '/acupuncture/'], laser: ['Laser Therapy', '/laser-therapy/'] };
   R.practitioner = (key) => {
