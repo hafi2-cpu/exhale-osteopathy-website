@@ -138,3 +138,11 @@ settings and redirects be exported and imported.
 - The phone team cards are a deliberate swipe row (next card peeks in).
 - WordPress "Sample Page" (id 2) set to Draft; it drops out of the sitemap when Rank Math refreshes its sitemap cache.
 - The 404 page is the theme's plain default ("The page can't be found"). Optional: a branded 404 with links to treatments, booking and contact.
+
+## Hosting, email and privacy (1 Dec 2026)
+- Live site: SiteGround (35.214.82.122). Staging: SiteGround, different server (35.214.23.206). Domain DNS on SiteGround nameservers.
+- Email: Google Workspace (MX smtp.google.com, SPF include:_spf.google.com). Old SiteGround antispam MX records (priority 10 to 30) also present; leave them alone at launch, tidy later.
+- A google-site-verification TXT already exists: check for an existing Search Console property before creating a new one.
+- Migration method: copy the new site into the live site's existing SiteGround space (SiteGround Migrator), so the domain, SSL and DNS stay put. Full backups of both sites first.
+- Privacy policy published on staging at /privacy-policy/ (page 3), linked in the footer; data controller Walsall Osteopathic Clinic Ltd. ICO registration number not shown yet.
+- Cookie banner: add with GA4 at launch (analytics only after consent).
