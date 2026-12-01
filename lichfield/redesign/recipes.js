@@ -228,5 +228,5 @@
     .replace(/@font-face\{[^}]*\}/g, '')            // fonts are loaded by Elementor on this site
     .replace(/content:"by Exhale"/g, 'content:""')
     .replace(/exhale-pregnancy-bump-hands/g, 'lop-none')
-    + '\n/* lop-phone-header: fit logo, Book now and menu on 381-480px phones */\n@media (max-width:480px){.ex-header>.e-con-inner{gap:14px!important}.ex-header .ex-logo img{height:30px!important;width:auto!important}}\n';
+    + '\n/* lop-phone-header: fit logo, Book now and menu on 381-480px phones */\n@media (max-width:480px){.ex-header>.e-con-inner{gap:14px!important}.ex-header .ex-logo img{height:30px!important;width:auto!important}}\n' + (window.LOP_THEME_CSS ? '\n' + window.LOP_THEME_CSS : '');
 })();

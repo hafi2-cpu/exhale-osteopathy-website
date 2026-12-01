@@ -1,0 +1,14 @@
+/* lop-soft-olive START: option A (softer olive), chosen 1 Dec 2026. Lighter olive panels; headings on cream stay dark. */
+html body .ex-header,html body #site-header.site-header,html body.home.sb-scrolled .ex-header{background:rgba(74,76,54,.97)!important}
+html body .elementor .e-con.sb-heroS,html body .elementor .e-con.sb-heroB{background-color:#5B5E44!important}
+html body .elementor .e-con.sb-sec--dark,html body .elementor .e-con.sb-card--dark,html body .elementor .e-con.sb-panel,html body .elementor .e-con.ex-shade,html body .ex-callcard,html body .elementor .e-con.ex-colcard.ex-alert,html body .ex-split-fig,html body .elementor .e-con.sb-infocard.sb-talkcard,html body .elementor .e-con:has(> .e-con.ex-how-grid),html body .elementor .e-con:has(> .e-con-inner > .e-con.ex-how-grid),html body .elementor .elementor-element-65ef905{background-color:#5B5E44!important}
+html body .elementor .e-con.e-parent.ex-tone-deep,html body .elementor .e-con.sb-panel.ex-lfbook{background-color:#4A4C36!important}
+html body .elementor .e-con.sb-glance-sec,html body .elementor .e-con.ex-bookband{background-color:#6B6E50!important}
+html body [data-elementor-type=footer] .e-con.e-parent{background-color:#3B3A28!important}
+html body .sb-fee-ic,html body .sb-chips li:first-child,html body .sb-quals .sb-reg a{background:#5B5E44!important;border-color:#5B5E44!important}
+/* readable text on the lighter panels */
+html body :is(.sb-heroS,.sb-heroB,.sb-sec--dark,.ex-shade,.ex-callcard,.sb-panel) .sb-kicker :is(.elementor-heading-title,a){color:#E6E3B8!important}
+html body :is(.sb-heroS,.sb-heroB,.sb-sec--dark,.sb-panel) :is(.sb-lead,.sb-text) :is(p,li){color:#F4EFEB!important}
+html body :is(.sb-glance-sec,.ex-bookband) :is(.elementor-heading-title,p,li,strong):not(.elementor-button *,[class*="ex-bc"],[class*="ex-bc"] *),html body .sb-glance :is(span,strong){color:#FFFFFF!important}
+html body :is(.sb-heroS,.sb-heroB,.sb-sec--dark,.ex-shade,.ex-callcard,.sb-panel,.ex-tone-deep) .sb-it,html body .ex-shade a:not(.elementor-button),html:not(#lop) body :is(.sb-heroS,.sb-heroB,.sb-sec--dark,.sb-panel) .sb-more a{color:#E6E3B8!important}
+/* lop-soft-olive END */
