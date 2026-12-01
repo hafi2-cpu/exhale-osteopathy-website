@@ -171,7 +171,7 @@
     // Registered with: GOsC and HCPC only
     const chips = XF.all(els, e => e.widgetType === 'image' && /ex-ft-chip/.test(e.settings._css_classes || '')).map(x => x.e);
     chips.forEach((c, i) => { if (i > 1) XF.remove(els, c); else c.settings.image = Object.assign({}, c.settings.image, XF.img(i ? 'hcpc' : 'gosc'), { alt: i ? 'HCPC registered' : 'General Osteopathic Council registered' }); });
-    T(els, /^©/, '© 2026 Lichfield Osteopathic Practice');
+    T(els, /^©/, '© 2026 Lichfield Osteopathic Practice · <a href="/privacy-policy/">Privacy policy</a>');
     // Exhale's analytics click tracking is Exhale's; leave it out
     XF.all(els, e => e.widgetType === 'html' && /gtag|dataLayer/.test(e.settings.html || '')).forEach(x => XF.remove(els, x.e));
     els[els.length - 1].elements.push(schema());

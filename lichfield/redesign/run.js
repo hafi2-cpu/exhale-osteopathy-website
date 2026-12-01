@@ -9,7 +9,7 @@
     for (let i = 0; i < 200 && !(window.elementor && elementor.getPreviewContainer && elementor.getPreviewContainer()); i++) await new Promise(r => setTimeout(r, 250));
     window.LOP_MEDIA = JSON.parse(await get('media-map.json')); window.LOP_EXMAP = JSON.parse(await get('exhale-image-map.json'));
     eval(await get('redesign/xf.js')); eval(await get('redesign/recipes.js')); eval(await get('redesign/pages.js')); eval(await get('redesign/pages2.js'));
-    window.LOP_DATA = { treat: JSON.parse(await get('data/treatments.json')), prac: JSON.parse(await get('data/practitioners.json')), cond: JSON.parse(await get('data/conditions.json')), reviews: JSON.parse(await get('data/reviews.json')) };
+    window.LOP_DATA = { treat: JSON.parse(await get('data/treatments.json')), prac: JSON.parse(await get('data/practitioners.json')), cond: JSON.parse(await get('data/conditions.json')), reviews: JSON.parse(await get('data/reviews.json')), privacy: await get('data/privacy.html') };
     try { window.LOP_THEME_CSS = await get('theme/soft-olive.css'); } catch (e) {}
     if (window.XF_EXTRA) for (const f of window.XF_EXTRA) eval(await get('redesign/' + f));
     await XF.load(); XS.log.push('loaded');

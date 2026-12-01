@@ -203,6 +203,24 @@
     return els;
   };
 
+  /* ================= PRIVACY POLICY ================= */
+  R.privacy = () => {
+    const c = R.contact();
+    const hero = c[0];
+    const hs = H([hero]);
+    hs[0].settings.title = '<a href="/">Home</a> → Privacy policy';
+    hs[1].settings.title = 'Privacy policy';
+    TXT([hero])[0].settings.editor = P('How Lichfield Osteopathic Practice collects, uses and looks after your personal information.');
+    const bs = W([hero], 'button');
+    bs[0].settings.text = 'Contact us'; bs[0].settings.link = Object.assign({}, bs[0].settings.link, { url: '/contact/', is_external: '' });
+    XF.all([hero], e => e.widgetType === 'html' && /<picture/.test(e.settings.html)).forEach(x => { x.e.settings.html = x.e.settings.html.replace(/alt="[^"]*"/, 'alt="Lichfield Osteopathic Practice, 30 Rotten Row"'); });
+    const id = () => Math.random().toString(16).slice(2, 9);
+    const css = '<style>.lop-legal{max-width:760px;margin:0 auto;font-family:Inter,system-ui,sans-serif;color:#2E2D1F;font-size:17px;line-height:1.7}.lop-legal h2{font-family:Outfit,system-ui,sans-serif;font-weight:800;text-transform:uppercase;font-size:22px;letter-spacing:.01em;margin:40px 0 12px;color:#2E2D1F}.lop-legal h2:first-child{margin-top:0}.lop-legal p,.lop-legal li{margin:0 0 14px}.lop-legal ul{padding-left:22px;margin:0 0 14px}.lop-legal a{color:#5B5E44;text-decoration:underline}</style>';
+    const body = { id: id(), elType: 'container', isInner: false, settings: { content_width: 'boxed', css_classes: 'sb-sec', padding: { unit: 'px', top: '80', right: '24', bottom: '96', left: '24', isLinked: false }, padding_mobile: { unit: 'px', top: '48', right: '20', bottom: '64', left: '20', isLinked: false }, background_background: 'classic', background_color: '#F4EFEB' },
+      elements: [{ id: id(), elType: 'widget', widgetType: 'html', isInner: false, settings: { html: css + '<div class="lop-legal">' + window.LOP_DATA.privacy + '</div>' }, elements: [] }] };
+    return [hero, body];
+  };
+
   /* ================= CONTACT ================= */
   R.contact = () => {
     const els = XF.base(XF.src('p358'));
