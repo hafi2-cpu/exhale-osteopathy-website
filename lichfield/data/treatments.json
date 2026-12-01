@@ -1157,15 +1157,15 @@
    ]
   },
   "villages": {
-   "name": "Whittington, Alrewas &amp; Fradley",
+   "name": "Whittington, Alrewas, Fradley &amp; Shenstone",
    "short": "Lichfield",
-   "h1": "Osteopath near Whittington, Alrewas &amp; Fradley",
-   "lead": "Osteopathy, physiotherapy and sports massage for people in Whittington, Alrewas, Fradley and the surrounding villages, at Lichfield Osteopathic Practice.",
+   "h1": "Osteopath near Whittington, Alrewas, Fradley &amp; Shenstone",
+   "lead": "Osteopathy, physiotherapy and sports massage for people in Whittington, Alrewas, Fradley, Shenstone and the surrounding villages, at Lichfield Osteopathic Practice.",
    "heroImg": "osteo-freta",
    "heroPos": "60% 35%",
    "facts": [
     {
-     "k": "From Whittington, Alrewas or Fradley",
+     "k": "From the villages",
      "v": "10 to 15 mins",
      "icon": "clock"
     },
@@ -1187,7 +1187,7 @@
    ],
    "introTitle": "Treatment close to Whittington, Alrewas or Fradley",
    "intro": [
-    "If you live in Whittington, Alrewas, Fradley or one of the nearby villages, our clinic at 30 Rotten Row in Lichfield is a short drive away. Lichfield Osteopathic Practice has been treating patients since 1983.",
+    "If you live in Whittington, Alrewas, Fradley, Shenstone or one of the nearby villages, our clinic at 30 Rotten Row in Lichfield is a short drive away. Lichfield Osteopathic Practice has been treating patients since 1983.",
     "Our team of registered osteopaths, a physiotherapist and massage therapists can help with back and neck pain, sports injuries, joint problems and more. You can book online, with evening and Saturday appointments for people who work."
    ],
    "ticks": [
@@ -1202,7 +1202,7 @@
      "id": "getting-here",
      "title": "Getting here from the villages",
      "paras": [
-      "Whittington is around 10 minutes away by car, and Alrewas and Fradley are a short drive along the A38. The clinic is at 30 Rotten Row, a few minutes’ walk from Lichfield city centre.",
+      "Whittington is around 10 minutes away by car, Alrewas and Fradley are a short drive along the A38, and Shenstone is around 10 minutes to the south along the A5127. The clinic is at 30 Rotten Row, a few minutes’ walk from Lichfield city centre.",
       "There is parking outside, and free parking at Tesco a few minutes’ walk away."
      ]
     },
@@ -1268,8 +1268,8 @@
    ],
    "faqs": [
     {
-     "q": "How far is the clinic from Whittington, Alrewas or Fradley?",
-     "a": "Lichfield Osteopathic Practice is at 30 Rotten Row, Lichfield WS13 6JB. From Whittington, Alrewas or Fradley it is around 10 to 15 minutes by car."
+     "q": "How far is the clinic from the villages?",
+     "a": "Lichfield Osteopathic Practice is at 30 Rotten Row, Lichfield WS13 6JB. From Whittington, Alrewas, Fradley or Shenstone it is around 10 to 15 minutes by car."
     },
     {
      "q": "Is there parking?",

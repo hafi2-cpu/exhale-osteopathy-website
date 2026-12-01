@@ -129,6 +129,6 @@ settings and redirects be exported and imported.
 - Linked from the footer ("Areas we cover") and the contact page.
 - At launch: set these 4 pages to Draft, and rebuild the footer and contact page with window.LOP_AREAS = false so the links are hidden.
 - 2 to 4 weeks after launch, once the "osteopath lichfield" ranking is steady: publish the 4 pages, rebuild footer and contact without that flag, and request indexing in Search Console.
-- Also then: add Tamworth, Burntwood, Whittington, Alrewas, Fradley, Rugeley and Armitage as service areas on the Google Business Profile.
+- Also then: add Tamworth, Burntwood, Whittington, Alrewas, Fradley, Shenstone, Rugeley and Armitage as service areas on the Google Business Profile.
 - Drive times on the pages are approximate ("about 20 minutes"); check them before publishing.
-- Shenstone was left out on purpose because it sits between the two clinics and is better served by Exhale.
+- Shenstone is covered by Lichfield (villages page), not Exhale (decided 1 Dec 2026).

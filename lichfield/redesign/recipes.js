@@ -9,7 +9,7 @@
   const SITE = { name: 'Lichfield Osteopathic Practice', addr: '30 Rotten Row, Lichfield, Staffordshire, WS13 6JB', phone: '01543 252673', tel: 'tel:+441543252673',
     maps: 'https://www.google.com/maps/search/?api=1&query=Lichfield+Osteopathic+Practice+30+Rotten+Row+Lichfield+WS13+6JB' };
   R.SITE = SITE;
-  R.AREAS = [['/osteopath-tamworth/', 'Tamworth'], ['/osteopath-burntwood/', 'Burntwood'], ['/osteopath-whittington-alrewas-fradley/', 'Whittington, Alrewas &amp; Fradley'], ['/osteopath-rugeley-armitage/', 'Rugeley &amp; Armitage']];
+  R.AREAS = [['/osteopath-tamworth/', 'Tamworth'], ['/osteopath-burntwood/', 'Burntwood'], ['/osteopath-whittington-alrewas-fradley/', 'Whittington, Alrewas, Fradley &amp; Shenstone'], ['/osteopath-rugeley-armitage/', 'Rugeley &amp; Armitage']];
   const TEAM = [
     ['freta', 'Freta Teklesenbet', 'Registered Osteopath'], ['emma', 'Emma Thompson', 'Registered Osteopath'],
     ['hafi', 'Hafi Rahman', 'Registered Osteopath'], ['david', 'David Brown', 'Registered Osteopath'],
