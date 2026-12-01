@@ -101,7 +101,7 @@
     }
     tryT(els, /^Osteopathy, physiotherapy, massage and more, all under one roof/, 'Osteopathy, physiotherapy and sports massage in Lichfield, all under one roof at 30 Rotten Row.');
     // Team
-    rebuildPeople(els, TEAM, true);
+    rebuildPeople(els, TEAM); // name and role only (cleaner); bios live on Meet the Team and profiles
     const teamGrid = XF.one(els, e => e.elType === 'container' && (e.elements || []).some(c => XF.linkOf(c) === '/freta-teklesenbet/')).e;
     if (teamGrid.settings.container_type === 'grid') {
       teamGrid.settings.grid_columns_grid = { unit: 'fr', size: 6, sizes: [] };
