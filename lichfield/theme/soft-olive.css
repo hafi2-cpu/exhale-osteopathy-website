@@ -12,4 +12,7 @@ html body :is(.sb-heroS,.sb-heroB,.sb-sec--dark,.ex-shade,.ex-callcard,.sb-panel
 html body :is(.sb-heroS,.sb-heroB,.sb-sec--dark,.sb-panel) :is(.sb-lead,.sb-text) :is(p,li){color:#F4EFEB!important}
 html body :is(.sb-glance-sec,.ex-bookband) :is(.elementor-heading-title,p,li,strong):not(.elementor-button *,[class*="ex-bc"],[class*="ex-bc"] *),html body .sb-glance :is(span,strong){color:#FFFFFF!important}
 html body :is(.sb-heroS,.sb-heroB,.sb-sec--dark,.ex-shade,.ex-callcard,.sb-panel,.ex-tone-deep) .sb-it,html body .ex-shade a:not(.elementor-button),html:not(#lop) body :is(.sb-heroS,.sb-heroB,.sb-sec--dark,.sb-panel) .sb-more a{color:#E6E3B8!important}
+/* round "i" info icons (pricing notes) */
+html body .e-con.ex-nowrap > .e-con.ex-fit:first-child:has(> .elementor-widget-heading:only-child){width:26px!important;min-width:26px!important;height:26px!important;flex:0 0 26px!important;justify-content:center!important;align-items:center!important;border-radius:50%!important}
+html body .e-con.ex-nowrap > .e-con.ex-fit:first-child:has(> .elementor-widget-heading:only-child) .elementor-heading-title{width:auto!important;text-align:center;line-height:1}
 /* lop-soft-olive END */
