@@ -117,3 +117,9 @@ settings and redirects be exported and imported.
 - SiteGround Optimizer > Frontend > CSS: Minify, Combine and Preload Combined CSS = on. Pages now load 2 stylesheets.
 - Customizer Additional CSS: phone header rule (logo 30px tall up to 480px) so the menu button no longer runs off 390-430px screens.
 - These settings carry over in a full-site migration; check they are still on after launch.
+
+## Google tools (decided 1 Dec 2026)
+- The current live site has no Search Console or Analytics, so there is nothing to carry over.
+- At launch: new Search Console Domain property and new GA4 property, under the same Google login and Analytics account as Exhale (separate properties). Link GA4 to the same Google Ads account. Add a cookie banner for Analytics.
+- Pricing: laser uses Exhale's prices (£75 initial with laser, £40 for 25 mins, £210 for a course of 6). Acupuncture is part of the session at no extra charge.
+- Reviews: Widgets for Google Reviews (Trustindex) plugin installed on staging; to be connected to the Lichfield Google profile.
