@@ -1182,144 +1182,6 @@
     "area"
    ]
   },
-  "villages": {
-   "name": "Whittington, Alrewas, Fradley &amp; Shenstone",
-   "short": "Lichfield",
-   "h1": "Osteopath near Whittington, Alrewas, Fradley &amp; Shenstone",
-   "lead": "Osteopathy, physiotherapy and sports massage for people in Whittington, Alrewas, Fradley, Shenstone and the surrounding villages, at Lichfield Osteopathic Practice.",
-   "heroImg": "osteo-freta",
-   "heroPos": "60% 35%",
-   "facts": [
-    {
-     "k": "From the villages",
-     "v": "10 to 15 mins",
-     "icon": "clock"
-    },
-    {
-     "k": "Clinic",
-     "v": "30 Rotten Row, Lichfield",
-     "icon": "pin"
-    },
-    {
-     "k": "Initial consultation",
-     "v": "£75",
-     "icon": "pound"
-    },
-    {
-     "k": "GP referral",
-     "v": "Not needed",
-     "icon": "check"
-    }
-   ],
-   "introTitle": "Treatment close to Whittington, Alrewas or Fradley",
-   "intro": [
-    "If you live in Whittington, Alrewas, Fradley, Shenstone or one of the nearby villages, our clinic at 30 Rotten Row in Lichfield is a short drive away. Lichfield Osteopathic Practice has been treating patients since 1983.",
-    "Our team of registered osteopaths, a physiotherapist and massage therapists can help with back and neck pain, sports injuries, joint problems and more. You can book online, with evening and Saturday appointments for people who work."
-   ],
-   "ticks": [
-    "Registered osteopaths, a physiotherapist and massage therapists",
-    "Open until 7pm on weekdays, plus Saturday physio and massage",
-    "Parking outside, and free parking nearby"
-   ],
-   "introImg": "osteo-arm",
-   "introAlt": "An osteopath treating a patient at Lichfield Osteopathic Practice",
-   "sections": [
-    {
-     "id": "getting-here",
-     "title": "Getting here from the villages",
-     "paras": [
-      "Whittington is around 10 minutes away by car, Alrewas and Fradley are a short drive along the A38, and Shenstone is around 10 minutes to the south along the A5127. The clinic is at 30 Rotten Row, a few minutes’ walk from Lichfield city centre.",
-      "There is parking outside, and free parking at Tesco a few minutes’ walk away."
-     ]
-    },
-    {
-     "id": "treatments",
-     "title": "Treatments we offer",
-     "paras": [
-      "We offer <a class=\"ex-underline-olive ex-w400\" href=\"/osteopathy/\">osteopathy</a>, <a class=\"ex-underline-olive ex-w400\" href=\"/peadiatric-osteopathy/\">cranial and paediatric osteopathy</a>, <a class=\"ex-underline-olive ex-w400\" href=\"/physiotherapy/\">physiotherapy</a>, <a class=\"ex-underline-olive ex-w400\" href=\"/massage/\">sports and deep tissue massage</a>, <a class=\"ex-underline-olive ex-w400\" href=\"/acupuncture/\">acupuncture</a> and <a class=\"ex-underline-olive ex-w400\" href=\"/laser-therapy/\">laser therapy</a>, all at one clinic.",
-      "Not sure which is right for you? Call us on 01543 252673 and we’ll help you choose."
-     ]
-    },
-    {
-     "id": "why-lichfield",
-     "title": "A local practice since 1983",
-     "paras": [
-      "Lichfield Osteopathic Practice was established in 1983. Our osteopaths are registered with the General Osteopathic Council and our physiotherapist with the HCPC, and your first appointment includes a full assessment so we can explain what’s going on and agree a plan with you.",
-      "Evening and Saturday appointments make it easier to fit treatment around work, school or training."
-     ]
-    }
-   ],
-   "techniques": [],
-   "condsTitle": "What we can help with",
-   "condsLead": "Patients see us for a wide variety of problems. Not sure if we can help? Call us on 01543 252673 for a quick chat before you book.",
-   "conds": [
-    "Back pain",
-    "Shoulder &amp; neck pain",
-    "Headaches",
-    "Knee &amp; ankle pain",
-    "Sciatica",
-    "Sports injuries",
-    "Arthritis pain",
-    "Changes to posture in pregnancy"
-   ],
-   "steps": [
-    {
-     "n": "01",
-     "t": "Your case history",
-     "d": "Your first appointment starts with a detailed case history."
-    },
-    {
-     "n": "02",
-     "t": "Examination",
-     "d": "Careful observation and examination, using palpation (feel through touch) to find areas of restriction, strain and weakness."
-    },
-    {
-     "n": "03",
-     "t": "Diagnosis &amp; plan",
-     "d": "We explain the diagnosis. By the second treatment your osteopath can usually tell you how many treatments are likely to be needed."
-    },
-    {
-     "n": "04",
-     "t": "After treatment",
-     "d": "You may feel a little sore or achy for up to 48 hours. Most people usually start feeling better after this."
-    }
-   ],
-   "team": [
-    "freta",
-    "emma",
-    "hafi",
-    "david",
-    "emre",
-    "zoe"
-   ],
-   "faqs": [
-    {
-     "q": "How far is the clinic from the villages?",
-     "a": "Lichfield Osteopathic Practice is at 30 Rotten Row, Lichfield WS13 6JB. From Whittington, Alrewas, Fradley or Shenstone it is around 10 to 15 minutes by car."
-    },
-    {
-     "q": "Is there parking?",
-     "a": "Yes. There is parking outside, and free parking at Tesco a few minutes’ walk away."
-    },
-    {
-     "q": "When can I come in?",
-     "a": "We’re open Monday to Friday from 9am to 7pm and on Saturday mornings, with osteopathy every weekday, hands-on physiotherapy on Tuesdays, Thursdays and Saturdays, and massage on Wednesday evenings and Saturday mornings. You can book online at any time."
-    },
-    {
-     "q": "Do I need a GP referral?",
-     "a": "No. You can book directly with us, with no need to see your GP first."
-    },
-    {
-     "q": "How much does it cost?",
-     "a": "An initial osteopathy consultation and treatment is £75 and a follow-up is £60. See our <a class=\"ex-underline-olive ex-w400\" href=\"/pricing/\">pricing page</a> for physiotherapy, massage and laser fees."
-    }
-   ],
-   "area": true,
-   "reviews": [
-    "What our <em class=\"sb-it\">patients say</em>",
-    "area"
-   ]
-  },
   "rugeley": {
    "name": "Rugeley &amp; Armitage",
    "short": "Lichfield",
@@ -1456,6 +1318,642 @@
    "reviews": [
     "What our <em class=\"sb-it\">patients say</em>",
     "area"
+   ]
+  },
+  "alrewas": {
+   "name": "Alrewas",
+   "short": "Lichfield",
+   "h1": "Osteopath near Alrewas",
+   "lead": "Osteopathy, physiotherapy, sports massage and baby osteopathy for people in Alrewas. Our Lichfield clinic is about 6 miles away, around 15 minutes by car along the A38.",
+   "heroImg": "osteo-freta",
+   "heroPos": "60% 35%",
+   "facts": [
+    {
+     "k": "By car via the A38",
+     "v": "About 15 mins",
+     "icon": "clock"
+    },
+    {
+     "k": "By bus (service 12)",
+     "v": "Hourly",
+     "icon": "clock"
+    },
+    {
+     "k": "Rated on Google",
+     "v": "5.0 stars",
+     "icon": "check"
+    },
+    {
+     "k": "Treating patients since",
+     "v": "1983",
+     "icon": "check"
+    }
+   ],
+   "introTitle": "Treatment close to Alrewas",
+   "intro": [
+    "Lichfield Osteopathic Practice has been treating patients since 1983, and Alrewas is a short drive away: about 6 miles, or around 15 minutes by car along the A38.",
+    "Osteopaths, a physiotherapist and massage therapists work together under one roof, so you can be assessed once and get the right treatment without being passed between clinics. Patients rate us 5.0 on Google."
+   ],
+   "ticks": [
+    "Osteopathy, physiotherapy and massage in one clinic",
+    "Gentle osteopathy for babies and children",
+    "Open until 7pm on weekdays, plus Saturday physio and massage"
+   ],
+   "introImg": "osteo-arm",
+   "introAlt": "An osteopath treating a patient at Lichfield Osteopathic Practice",
+   "sections": [
+    {
+     "id": "getting-here",
+     "title": "Getting here from Alrewas",
+     "paras": [
+      "<strong>By car:</strong> join the A38 southbound towards Lichfield, about 6 miles. The clinic is at 30 Rotten Row, a few minutes’ walk from the city centre, with parking outside and free parking at Tesco a few minutes’ walk away.",
+      "<strong>By bus:</strong> the number 12 runs between Alrewas and Lichfield bus station, roughly every hour. From the bus station it’s a short walk to Rotten Row."
+     ]
+    },
+    {
+     "id": "why-us",
+     "title": "Why patients from Alrewas choose us",
+     "paras": [
+      "<strong>One team, one place.</strong> Our osteopaths, physiotherapist and massage therapists work side by side and share your notes, so if you need a different kind of treatment we can arrange it in the same clinic.",
+      "<strong>Care for the whole family.</strong> We treat all ages, from <a class=\"ex-underline-olive ex-w400\" href=\"/peadiatric-osteopathy/\">babies and children</a> to people in later life, and offer <a class=\"ex-underline-olive ex-w400\" href=\"/massage/\">pregnancy massage</a> as well as osteopathy during pregnancy.",
+      "<strong>Clear prices, easy booking.</strong> An initial osteopathy consultation is £75 and a follow-up is £60. All our fees are on our <a class=\"ex-underline-olive ex-w400\" href=\"/pricing/\">pricing page</a>, you can book online at any time, and you don’t need a GP referral."
+     ]
+    },
+    {
+     "id": "common-problems",
+     "title": "Pain from work, sport and everyday life",
+     "paras": [
+      "<strong>Driving and desk work.</strong> Regular trips on the A38 and long days at a desk often lead to <a class=\"ex-underline-olive ex-w400\" href=\"/back-pain/\">back pain</a>, <a class=\"ex-underline-olive ex-w400\" href=\"/neck-pain/\">neck pain</a> and headaches.",
+      "<strong>Active lives.</strong> Walking, running, cycling and gardening can all bring on <a class=\"ex-underline-olive ex-w400\" href=\"/knee-pain/\">knee</a>, <a class=\"ex-underline-olive ex-w400\" href=\"/hip-pain/\">hip</a> and <a class=\"ex-underline-olive ex-w400\" href=\"/ankle-pain/\">foot and ankle</a> problems. We’ll treat the cause and help you keep doing what you enjoy.",
+      "<strong>Pregnancy and new parents.</strong> Gentle osteopathy and pregnancy massage can ease the aches of pregnancy, and we see babies too."
+     ]
+    },
+    {
+     "id": "treatments",
+     "title": "Treatments for Alrewas patients",
+     "paras": [
+      "<a class=\"ex-underline-olive ex-w400\" href=\"/osteopathy/\">Osteopathy</a> every weekday with our registered osteopaths. <a class=\"ex-underline-olive ex-w400\" href=\"/physiotherapy/\">Hands-on physiotherapy</a> with Emre on Tuesdays, Thursdays and Saturdays. <a class=\"ex-underline-olive ex-w400\" href=\"/massage/\">Sports and deep tissue massage</a> with Zoe on Wednesday evenings and Saturday mornings.",
+      "<a class=\"ex-underline-olive ex-w400\" href=\"/peadiatric-osteopathy/\">Baby and children’s osteopathy</a>, <a class=\"ex-underline-olive ex-w400\" href=\"/acupuncture/\">acupuncture</a> (included in your session at no extra charge) and <a class=\"ex-underline-olive ex-w400\" href=\"/laser-therapy/\">laser therapy</a> are available too. Not sure which to book? Call us on 01543 252673 and we’ll help you choose."
+     ]
+    }
+   ],
+   "techniques": [],
+   "condsTitle": "What we can help with",
+   "condsLead": "Patients see us for a wide variety of problems. Not sure if we can help? Call us on 01543 252673 for a quick chat before you book.",
+   "conds": [
+    "Back pain",
+    "Shoulder &amp; neck pain",
+    "Headaches",
+    "Knee &amp; ankle pain",
+    "Sciatica",
+    "Sports injuries",
+    "Arthritis pain",
+    "Changes to posture in pregnancy"
+   ],
+   "steps": [
+    {
+     "n": "01",
+     "t": "Your case history",
+     "d": "Your first appointment starts with a detailed case history."
+    },
+    {
+     "n": "02",
+     "t": "Examination",
+     "d": "Careful observation and examination, using palpation (feel through touch) to find areas of restriction, strain and weakness."
+    },
+    {
+     "n": "03",
+     "t": "Diagnosis &amp; plan",
+     "d": "We explain the diagnosis. By the second treatment your osteopath can usually tell you how many treatments are likely to be needed."
+    },
+    {
+     "n": "04",
+     "t": "After treatment",
+     "d": "You may feel a little sore or achy for up to 48 hours. Most people usually start feeling better after this."
+    }
+   ],
+   "team": [
+    "freta",
+    "emma",
+    "hafi",
+    "david",
+    "emre",
+    "zoe"
+   ],
+   "faqs": [
+    {
+     "q": "How far is the clinic from Alrewas?",
+     "a": "Lichfield Osteopathic Practice is at 30 Rotten Row, Lichfield WS13 6JB, about 6 miles from Alrewas. It’s around 15 minutes by car along the A38."
+    },
+    {
+     "q": "Can I get the bus from Alrewas?",
+     "a": "Yes. The number 12 bus runs between Alrewas and Lichfield bus station, roughly every hour. The clinic is a short walk from the bus station."
+    },
+    {
+     "q": "Is there parking?",
+     "a": "Yes. There is parking outside, and free parking at Tesco a few minutes’ walk away."
+    },
+    {
+     "q": "When can I come in?",
+     "a": "We’re open Monday to Friday from 9am to 7pm and on Saturday mornings, with osteopathy every weekday, hands-on physiotherapy on Tuesdays, Thursdays and Saturdays, and massage on Wednesday evenings and Saturday mornings. You can book online at any time."
+    },
+    {
+     "q": "Do you treat babies and children?",
+     "a": "Yes. Our osteopaths treat all ages, from babies to people in later life, using gentle techniques for babies and children. See <a class=\"ex-underline-olive ex-w400\" href=\"/peadiatric-osteopathy/\">baby osteopathy</a> for more."
+    },
+    {
+     "q": "Do I need a GP referral?",
+     "a": "No. You can book directly with us, with no need to see your GP first."
+    },
+    {
+     "q": "How much does it cost?",
+     "a": "An initial osteopathy consultation and treatment is £75 and a follow-up is £60. See our <a class=\"ex-underline-olive ex-w400\" href=\"/pricing/\">pricing page</a> for physiotherapy, massage and laser fees."
+    }
+   ],
+   "area": true,
+   "reviews": [
+    "What our <em class=\"sb-it\">patients say</em>",
+    [
+     "adele",
+     "shabana",
+     "peter"
+    ]
+   ]
+  },
+  "fradley": {
+   "name": "Fradley",
+   "short": "Lichfield",
+   "h1": "Osteopath near Fradley",
+   "lead": "Osteopathy, physiotherapy, sports massage and baby osteopathy for people in Fradley. Our Lichfield clinic is about 4 miles away, around 10 minutes by car.",
+   "heroImg": "osteo-freta",
+   "heroPos": "60% 35%",
+   "facts": [
+    {
+     "k": "By car from Fradley",
+     "v": "About 10 mins",
+     "icon": "clock"
+    },
+    {
+     "k": "By bus (service 12)",
+     "v": "Hourly",
+     "icon": "clock"
+    },
+    {
+     "k": "Rated on Google",
+     "v": "5.0 stars",
+     "icon": "check"
+    },
+    {
+     "k": "Treating patients since",
+     "v": "1983",
+     "icon": "check"
+    }
+   ],
+   "introTitle": "Treatment close to Fradley",
+   "intro": [
+    "Lichfield Osteopathic Practice has been treating patients since 1983, and Fradley is one of our closest villages: about 4 miles, or around 10 minutes by car.",
+    "Osteopaths, a physiotherapist and massage therapists work together under one roof, so you can be assessed once and get the right treatment without being passed between clinics. Patients rate us 5.0 on Google."
+   ],
+   "ticks": [
+    "Osteopathy, physiotherapy and massage in one clinic",
+    "Gentle osteopathy for babies and children",
+    "Open until 7pm on weekdays, plus Saturday physio and massage"
+   ],
+   "introImg": "osteo-arm",
+   "introAlt": "An osteopath treating a patient at Lichfield Osteopathic Practice",
+   "sections": [
+    {
+     "id": "getting-here",
+     "title": "Getting here from Fradley",
+     "paras": [
+      "<strong>By car:</strong> head south towards Lichfield, about 4 miles. The clinic is at 30 Rotten Row, a few minutes’ walk from the city centre, with parking outside and free parking at Tesco a few minutes’ walk away.",
+      "<strong>By bus:</strong> the number 12 links Fradley with Lichfield bus station, roughly every hour. From the bus station it’s a short walk to Rotten Row."
+     ]
+    },
+    {
+     "id": "why-us",
+     "title": "Why patients from Fradley choose us",
+     "paras": [
+      "<strong>One team, one place.</strong> Our osteopaths, physiotherapist and massage therapists work side by side and share your notes, so if you need a different kind of treatment we can arrange it in the same clinic.",
+      "<strong>Care for the whole family.</strong> We treat all ages, from <a class=\"ex-underline-olive ex-w400\" href=\"/peadiatric-osteopathy/\">babies and children</a> to people in later life, and offer <a class=\"ex-underline-olive ex-w400\" href=\"/massage/\">pregnancy massage</a> as well as osteopathy during pregnancy.",
+      "<strong>Clear prices, easy booking.</strong> An initial osteopathy consultation is £75 and a follow-up is £60. All our fees are on our <a class=\"ex-underline-olive ex-w400\" href=\"/pricing/\">pricing page</a>, you can book online at any time, and you don’t need a GP referral."
+     ]
+    },
+    {
+     "id": "common-problems",
+     "title": "Pain from work, sport and everyday life",
+     "paras": [
+      "<strong>Physical jobs.</strong> Lifting, shift work and long hours on your feet, whether in a warehouse, on site or at home, can strain the <a class=\"ex-underline-olive ex-w400\" href=\"/back-pain/\">back</a>, hips and knees. We’ll treat the problem and give you practical advice for work.",
+      "<strong>Desk work and driving.</strong> Long days at a screen or behind the wheel often lead to <a class=\"ex-underline-olive ex-w400\" href=\"/neck-pain/\">neck pain</a>, <a class=\"ex-underline-olive ex-w400\" href=\"/shoulder-pain/\">shoulder pain</a> and headaches.",
+      "<strong>Young families.</strong> Gentle osteopathy and pregnancy massage can ease the aches of pregnancy, and we see babies and children too."
+     ]
+    },
+    {
+     "id": "treatments",
+     "title": "Treatments for Fradley patients",
+     "paras": [
+      "<a class=\"ex-underline-olive ex-w400\" href=\"/osteopathy/\">Osteopathy</a> every weekday with our registered osteopaths. <a class=\"ex-underline-olive ex-w400\" href=\"/physiotherapy/\">Hands-on physiotherapy</a> with Emre on Tuesdays, Thursdays and Saturdays. <a class=\"ex-underline-olive ex-w400\" href=\"/massage/\">Sports and deep tissue massage</a> with Zoe on Wednesday evenings and Saturday mornings.",
+      "<a class=\"ex-underline-olive ex-w400\" href=\"/peadiatric-osteopathy/\">Baby and children’s osteopathy</a>, <a class=\"ex-underline-olive ex-w400\" href=\"/acupuncture/\">acupuncture</a> (included in your session at no extra charge) and <a class=\"ex-underline-olive ex-w400\" href=\"/laser-therapy/\">laser therapy</a> are available too. Not sure which to book? Call us on 01543 252673 and we’ll help you choose."
+     ]
+    }
+   ],
+   "techniques": [],
+   "condsTitle": "What we can help with",
+   "condsLead": "Patients see us for a wide variety of problems. Not sure if we can help? Call us on 01543 252673 for a quick chat before you book.",
+   "conds": [
+    "Back pain",
+    "Shoulder &amp; neck pain",
+    "Headaches",
+    "Knee &amp; ankle pain",
+    "Sciatica",
+    "Sports injuries",
+    "Arthritis pain",
+    "Changes to posture in pregnancy"
+   ],
+   "steps": [
+    {
+     "n": "01",
+     "t": "Your case history",
+     "d": "Your first appointment starts with a detailed case history."
+    },
+    {
+     "n": "02",
+     "t": "Examination",
+     "d": "Careful observation and examination, using palpation (feel through touch) to find areas of restriction, strain and weakness."
+    },
+    {
+     "n": "03",
+     "t": "Diagnosis &amp; plan",
+     "d": "We explain the diagnosis. By the second treatment your osteopath can usually tell you how many treatments are likely to be needed."
+    },
+    {
+     "n": "04",
+     "t": "After treatment",
+     "d": "You may feel a little sore or achy for up to 48 hours. Most people usually start feeling better after this."
+    }
+   ],
+   "team": [
+    "freta",
+    "emma",
+    "hafi",
+    "david",
+    "emre",
+    "zoe"
+   ],
+   "faqs": [
+    {
+     "q": "How far is the clinic from Fradley?",
+     "a": "Lichfield Osteopathic Practice is at 30 Rotten Row, Lichfield WS13 6JB, about 4 miles from Fradley. It’s around 10 minutes by car."
+    },
+    {
+     "q": "Can I get the bus from Fradley?",
+     "a": "Yes. The number 12 bus links Fradley with Lichfield bus station, roughly every hour. The clinic is a short walk from the bus station."
+    },
+    {
+     "q": "Is there parking?",
+     "a": "Yes. There is parking outside, and free parking at Tesco a few minutes’ walk away."
+    },
+    {
+     "q": "When can I come in?",
+     "a": "We’re open Monday to Friday from 9am to 7pm and on Saturday mornings, with osteopathy every weekday, hands-on physiotherapy on Tuesdays, Thursdays and Saturdays, and massage on Wednesday evenings and Saturday mornings. You can book online at any time."
+    },
+    {
+     "q": "Do you treat babies and children?",
+     "a": "Yes. Our osteopaths treat all ages, from babies to people in later life, using gentle techniques for babies and children. See <a class=\"ex-underline-olive ex-w400\" href=\"/peadiatric-osteopathy/\">baby osteopathy</a> for more."
+    },
+    {
+     "q": "Do I need a GP referral?",
+     "a": "No. You can book directly with us, with no need to see your GP first."
+    },
+    {
+     "q": "How much does it cost?",
+     "a": "An initial osteopathy consultation and treatment is £75 and a follow-up is £60. See our <a class=\"ex-underline-olive ex-w400\" href=\"/pricing/\">pricing page</a> for physiotherapy, massage and laser fees."
+    }
+   ],
+   "area": true,
+   "reviews": [
+    "What our <em class=\"sb-it\">patients say</em>",
+    [
+     "shabana",
+     "kimberley",
+     "james"
+    ]
+   ]
+  },
+  "whittington": {
+   "name": "Whittington",
+   "short": "Lichfield",
+   "h1": "Osteopath near Whittington",
+   "lead": "Osteopathy, physiotherapy, sports massage and baby osteopathy for people in Whittington. Our Lichfield clinic is about 3 miles away, around 10 minutes by car.",
+   "heroImg": "osteo-freta",
+   "heroPos": "60% 35%",
+   "facts": [
+    {
+     "k": "By car from Whittington",
+     "v": "About 10 mins",
+     "icon": "clock"
+    },
+    {
+     "k": "Clinic",
+     "v": "30 Rotten Row, Lichfield",
+     "icon": "pin"
+    },
+    {
+     "k": "Rated on Google",
+     "v": "5.0 stars",
+     "icon": "check"
+    },
+    {
+     "k": "Treating patients since",
+     "v": "1983",
+     "icon": "check"
+    }
+   ],
+   "introTitle": "Treatment close to Whittington",
+   "intro": [
+    "Lichfield Osteopathic Practice has been treating patients since 1983, and Whittington is one of our nearest villages: about 3 miles, or around 10 minutes by car.",
+    "Osteopaths, a physiotherapist and massage therapists work together under one roof, so you can be assessed once and get the right treatment without being passed between clinics. Patients rate us 5.0 on Google."
+   ],
+   "ticks": [
+    "Osteopathy, physiotherapy and massage in one clinic",
+    "Gentle osteopathy for babies and children",
+    "Open until 7pm on weekdays, plus Saturday physio and massage"
+   ],
+   "introImg": "osteo-arm",
+   "introAlt": "An osteopath treating a patient at Lichfield Osteopathic Practice",
+   "sections": [
+    {
+     "id": "getting-here",
+     "title": "Getting here from Whittington",
+     "paras": [
+      "<strong>By car:</strong> head west towards Lichfield, about 3 miles. The clinic is at 30 Rotten Row, a few minutes’ walk from the city centre, with parking outside and free parking at Tesco a few minutes’ walk away.",
+      "Because we’re so close, it’s easy to fit an appointment around work or the school run, including early evenings during the week."
+     ]
+    },
+    {
+     "id": "why-us",
+     "title": "Why patients from Whittington choose us",
+     "paras": [
+      "<strong>One team, one place.</strong> Our osteopaths, physiotherapist and massage therapists work side by side and share your notes, so if you need a different kind of treatment we can arrange it in the same clinic.",
+      "<strong>Care for the whole family.</strong> We treat all ages, from <a class=\"ex-underline-olive ex-w400\" href=\"/peadiatric-osteopathy/\">babies and children</a> to people in later life, and offer <a class=\"ex-underline-olive ex-w400\" href=\"/massage/\">pregnancy massage</a> as well as osteopathy during pregnancy.",
+      "<strong>Clear prices, easy booking.</strong> An initial osteopathy consultation is £75 and a follow-up is £60. All our fees are on our <a class=\"ex-underline-olive ex-w400\" href=\"/pricing/\">pricing page</a>, you can book online at any time, and you don’t need a GP referral."
+     ]
+    },
+    {
+     "id": "common-problems",
+     "title": "Pain from work, sport and everyday life",
+     "paras": [
+      "<strong>Desk work and driving.</strong> Long days at a screen or behind the wheel often lead to <a class=\"ex-underline-olive ex-w400\" href=\"/back-pain/\">back pain</a>, <a class=\"ex-underline-olive ex-w400\" href=\"/neck-pain/\">neck pain</a> and <a class=\"ex-underline-olive ex-w400\" href=\"/headaches/\">headaches</a>.",
+      "<strong>Sport and exercise.</strong> Running, golf, football or the gym: we see <a class=\"ex-underline-olive ex-w400\" href=\"/sports-injuries/\">sports injuries</a> of all kinds, with <a class=\"ex-underline-olive ex-w400\" href=\"/massage/\">sports massage</a> and <a class=\"ex-underline-olive ex-w400\" href=\"/physiotherapy/\">physiotherapy</a> to help you get back to it.",
+      "<strong>Later life.</strong> Stiff joints and arthritis don’t have to stop you. Gentle osteopathy can ease pain and help you stay mobile."
+     ]
+    },
+    {
+     "id": "treatments",
+     "title": "Treatments for Whittington patients",
+     "paras": [
+      "<a class=\"ex-underline-olive ex-w400\" href=\"/osteopathy/\">Osteopathy</a> every weekday with our registered osteopaths. <a class=\"ex-underline-olive ex-w400\" href=\"/physiotherapy/\">Hands-on physiotherapy</a> with Emre on Tuesdays, Thursdays and Saturdays. <a class=\"ex-underline-olive ex-w400\" href=\"/massage/\">Sports and deep tissue massage</a> with Zoe on Wednesday evenings and Saturday mornings.",
+      "<a class=\"ex-underline-olive ex-w400\" href=\"/peadiatric-osteopathy/\">Baby and children’s osteopathy</a>, <a class=\"ex-underline-olive ex-w400\" href=\"/acupuncture/\">acupuncture</a> (included in your session at no extra charge) and <a class=\"ex-underline-olive ex-w400\" href=\"/laser-therapy/\">laser therapy</a> are available too. Not sure which to book? Call us on 01543 252673 and we’ll help you choose."
+     ]
+    }
+   ],
+   "techniques": [],
+   "condsTitle": "What we can help with",
+   "condsLead": "Patients see us for a wide variety of problems. Not sure if we can help? Call us on 01543 252673 for a quick chat before you book.",
+   "conds": [
+    "Back pain",
+    "Shoulder &amp; neck pain",
+    "Headaches",
+    "Knee &amp; ankle pain",
+    "Sciatica",
+    "Sports injuries",
+    "Arthritis pain",
+    "Changes to posture in pregnancy"
+   ],
+   "steps": [
+    {
+     "n": "01",
+     "t": "Your case history",
+     "d": "Your first appointment starts with a detailed case history."
+    },
+    {
+     "n": "02",
+     "t": "Examination",
+     "d": "Careful observation and examination, using palpation (feel through touch) to find areas of restriction, strain and weakness."
+    },
+    {
+     "n": "03",
+     "t": "Diagnosis &amp; plan",
+     "d": "We explain the diagnosis. By the second treatment your osteopath can usually tell you how many treatments are likely to be needed."
+    },
+    {
+     "n": "04",
+     "t": "After treatment",
+     "d": "You may feel a little sore or achy for up to 48 hours. Most people usually start feeling better after this."
+    }
+   ],
+   "team": [
+    "freta",
+    "emma",
+    "hafi",
+    "david",
+    "emre",
+    "zoe"
+   ],
+   "faqs": [
+    {
+     "q": "How far is the clinic from Whittington?",
+     "a": "Lichfield Osteopathic Practice is at 30 Rotten Row, Lichfield WS13 6JB, about 3 miles from Whittington. It’s around 10 minutes by car."
+    },
+    {
+     "q": "Is there parking?",
+     "a": "Yes. There is parking outside, and free parking at Tesco a few minutes’ walk away."
+    },
+    {
+     "q": "When can I come in?",
+     "a": "We’re open Monday to Friday from 9am to 7pm and on Saturday mornings, with osteopathy every weekday, hands-on physiotherapy on Tuesdays, Thursdays and Saturdays, and massage on Wednesday evenings and Saturday mornings. You can book online at any time."
+    },
+    {
+     "q": "Do you treat babies and children?",
+     "a": "Yes. Our osteopaths treat all ages, from babies to people in later life, using gentle techniques for babies and children. See <a class=\"ex-underline-olive ex-w400\" href=\"/peadiatric-osteopathy/\">baby osteopathy</a> for more."
+    },
+    {
+     "q": "Do I need a GP referral?",
+     "a": "No. You can book directly with us, with no need to see your GP first."
+    },
+    {
+     "q": "How much does it cost?",
+     "a": "An initial osteopathy consultation and treatment is £75 and a follow-up is £60. See our <a class=\"ex-underline-olive ex-w400\" href=\"/pricing/\">pricing page</a> for physiotherapy, massage and laser fees."
+    }
+   ],
+   "area": true,
+   "reviews": [
+    "What our <em class=\"sb-it\">patients say</em>",
+    [
+     "peter",
+     "garbo",
+     "adele"
+    ]
+   ]
+  },
+  "shenstone": {
+   "name": "Shenstone",
+   "short": "Lichfield",
+   "h1": "Osteopath near Shenstone",
+   "lead": "Osteopathy, physiotherapy, sports massage and baby osteopathy for people in Shenstone. Our Lichfield clinic is about 10 minutes away by car, or 5 minutes by train.",
+   "heroImg": "osteo-freta",
+   "heroPos": "60% 35%",
+   "facts": [
+    {
+     "k": "By train to Lichfield City",
+     "v": "About 5 mins",
+     "icon": "clock"
+    },
+    {
+     "k": "By car via the A5127",
+     "v": "About 10 mins",
+     "icon": "clock"
+    },
+    {
+     "k": "Rated on Google",
+     "v": "5.0 stars",
+     "icon": "check"
+    },
+    {
+     "k": "Treating patients since",
+     "v": "1983",
+     "icon": "check"
+    }
+   ],
+   "introTitle": "Treatment close to Shenstone",
+   "intro": [
+    "Lichfield Osteopathic Practice has been treating patients since 1983, and Shenstone is close by: around 10 minutes by car, or about 5 minutes on the train to Lichfield City.",
+    "Osteopaths, a physiotherapist and massage therapists work together under one roof, so you can be assessed once and get the right treatment without being passed between clinics. Patients rate us 5.0 on Google."
+   ],
+   "ticks": [
+    "Osteopathy, physiotherapy and massage in one clinic",
+    "Gentle osteopathy for babies and children",
+    "Open until 7pm on weekdays, plus Saturday physio and massage"
+   ],
+   "introImg": "osteo-arm",
+   "introAlt": "An osteopath treating a patient at Lichfield Osteopathic Practice",
+   "sections": [
+    {
+     "id": "getting-here",
+     "title": "Getting here from Shenstone",
+     "paras": [
+      "<strong>By train:</strong> Shenstone station is on the Cross City line, and trains reach Lichfield City in about 5 to 6 minutes, roughly twice an hour. From Lichfield City station it’s a short walk to the clinic at 30 Rotten Row.",
+      "<strong>By car:</strong> head north on the A5127 towards Lichfield, about 4 miles. There is parking outside, and free parking at Tesco a few minutes’ walk away."
+     ]
+    },
+    {
+     "id": "why-us",
+     "title": "Why patients from Shenstone choose us",
+     "paras": [
+      "<strong>One team, one place.</strong> Our osteopaths, physiotherapist and massage therapists work side by side and share your notes, so if you need a different kind of treatment we can arrange it in the same clinic.",
+      "<strong>Care for the whole family.</strong> We treat all ages, from <a class=\"ex-underline-olive ex-w400\" href=\"/peadiatric-osteopathy/\">babies and children</a> to people in later life, and offer <a class=\"ex-underline-olive ex-w400\" href=\"/massage/\">pregnancy massage</a> as well as osteopathy during pregnancy.",
+      "<strong>Clear prices, easy booking.</strong> An initial osteopathy consultation is £75 and a follow-up is £60. All our fees are on our <a class=\"ex-underline-olive ex-w400\" href=\"/pricing/\">pricing page</a>, you can book online at any time, and you don’t need a GP referral."
+     ]
+    },
+    {
+     "id": "common-problems",
+     "title": "Pain from work, sport and everyday life",
+     "paras": [
+      "<strong>Commuting and desk work.</strong> Long days at a desk and regular trips into Birmingham often lead to <a class=\"ex-underline-olive ex-w400\" href=\"/back-pain/\">back pain</a>, <a class=\"ex-underline-olive ex-w400\" href=\"/neck-pain/\">neck pain</a> and <a class=\"ex-underline-olive ex-w400\" href=\"/headaches/\">headaches</a>.",
+      "<strong>Sport and exercise.</strong> Running, cycling, tennis or the gym: we see <a class=\"ex-underline-olive ex-w400\" href=\"/sports-injuries/\">sports injuries</a> of all kinds, with <a class=\"ex-underline-olive ex-w400\" href=\"/massage/\">sports massage</a> and <a class=\"ex-underline-olive ex-w400\" href=\"/physiotherapy/\">physiotherapy</a> to help you get back to it.",
+      "<strong>Pregnancy and new parents.</strong> Gentle osteopathy and pregnancy massage can ease the aches of pregnancy, and we see babies too."
+     ]
+    },
+    {
+     "id": "treatments",
+     "title": "Treatments for Shenstone patients",
+     "paras": [
+      "<a class=\"ex-underline-olive ex-w400\" href=\"/osteopathy/\">Osteopathy</a> every weekday with our registered osteopaths. <a class=\"ex-underline-olive ex-w400\" href=\"/physiotherapy/\">Hands-on physiotherapy</a> with Emre on Tuesdays, Thursdays and Saturdays. <a class=\"ex-underline-olive ex-w400\" href=\"/massage/\">Sports and deep tissue massage</a> with Zoe on Wednesday evenings and Saturday mornings.",
+      "<a class=\"ex-underline-olive ex-w400\" href=\"/peadiatric-osteopathy/\">Baby and children’s osteopathy</a>, <a class=\"ex-underline-olive ex-w400\" href=\"/acupuncture/\">acupuncture</a> (included in your session at no extra charge) and <a class=\"ex-underline-olive ex-w400\" href=\"/laser-therapy/\">laser therapy</a> are available too. Not sure which to book? Call us on 01543 252673 and we’ll help you choose."
+     ]
+    }
+   ],
+   "techniques": [],
+   "condsTitle": "What we can help with",
+   "condsLead": "Patients see us for a wide variety of problems. Not sure if we can help? Call us on 01543 252673 for a quick chat before you book.",
+   "conds": [
+    "Back pain",
+    "Shoulder &amp; neck pain",
+    "Headaches",
+    "Knee &amp; ankle pain",
+    "Sciatica",
+    "Sports injuries",
+    "Arthritis pain",
+    "Changes to posture in pregnancy"
+   ],
+   "steps": [
+    {
+     "n": "01",
+     "t": "Your case history",
+     "d": "Your first appointment starts with a detailed case history."
+    },
+    {
+     "n": "02",
+     "t": "Examination",
+     "d": "Careful observation and examination, using palpation (feel through touch) to find areas of restriction, strain and weakness."
+    },
+    {
+     "n": "03",
+     "t": "Diagnosis &amp; plan",
+     "d": "We explain the diagnosis. By the second treatment your osteopath can usually tell you how many treatments are likely to be needed."
+    },
+    {
+     "n": "04",
+     "t": "After treatment",
+     "d": "You may feel a little sore or achy for up to 48 hours. Most people usually start feeling better after this."
+    }
+   ],
+   "team": [
+    "freta",
+    "emma",
+    "hafi",
+    "david",
+    "emre",
+    "zoe"
+   ],
+   "faqs": [
+    {
+     "q": "How far is the clinic from Shenstone?",
+     "a": "Lichfield Osteopathic Practice is at 30 Rotten Row, Lichfield WS13 6JB, about 4 miles from Shenstone. It’s around 10 minutes by car along the A5127."
+    },
+    {
+     "q": "Can I get the train from Shenstone?",
+     "a": "Yes. Trains from Shenstone reach Lichfield City in about 5 to 6 minutes, roughly twice an hour, and the clinic is a short walk from the station."
+    },
+    {
+     "q": "Is there parking?",
+     "a": "Yes. There is parking outside, and free parking at Tesco a few minutes’ walk away."
+    },
+    {
+     "q": "When can I come in?",
+     "a": "We’re open Monday to Friday from 9am to 7pm and on Saturday mornings, with osteopathy every weekday, hands-on physiotherapy on Tuesdays, Thursdays and Saturdays, and massage on Wednesday evenings and Saturday mornings. You can book online at any time."
+    },
+    {
+     "q": "Do you treat babies and children?",
+     "a": "Yes. Our osteopaths treat all ages, from babies to people in later life, using gentle techniques for babies and children. See <a class=\"ex-underline-olive ex-w400\" href=\"/peadiatric-osteopathy/\">baby osteopathy</a> for more."
+    },
+    {
+     "q": "Do I need a GP referral?",
+     "a": "No. You can book directly with us, with no need to see your GP first."
+    },
+    {
+     "q": "How much does it cost?",
+     "a": "An initial osteopathy consultation and treatment is £75 and a follow-up is £60. See our <a class=\"ex-underline-olive ex-w400\" href=\"/pricing/\">pricing page</a> for physiotherapy, massage and laser fees."
+    }
+   ],
+   "area": true,
+   "reviews": [
+    "What our <em class=\"sb-it\">patients say</em>",
+    [
+     "shiraz",
+     "shabana",
+     "peter"
+    ]
    ]
   }
  },
