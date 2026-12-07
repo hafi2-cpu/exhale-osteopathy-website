@@ -90,14 +90,16 @@
     T(els, /^A family clinic in Sutton Coldfield/, 'A Lichfield clinic, caring for patients since 1983');
     T(els, /^Exhale is a family osteopathy clinic/, '<p>Lichfield Osteopathic Practice is a clinic of four registered osteopaths, a physiotherapist and a sports massage therapist at 30 Rotten Row, a few minutes’ walk from Lichfield city centre.</p><p>Our team covers a broad spectrum of osteopathic skills, including classical, cranial and paediatric osteopathy, sports injuries and functional medicine. We see patients of all ages, from babies to later life, for back and neck pain, headaches, joint problems, sports injuries and changes to posture in pregnancy.</p><p>As well as <a href="/osteopathy/">osteopathy</a> and <a href="/peadiatric-osteopathy/">cranial osteopathy</a>, our osteopaths in Lichfield work alongside our <a href="/physiotherapy/">physiotherapist</a> and <a href="/massage/">sports massage therapist</a>. Whether you’re dealing with <a href="/back-pain/">back</a>, <a href="/neck-pain/">neck</a>, <a href="/shoulder-pain/">shoulder</a>, <a href="/hip-pain/">hip</a> or <a href="/knee-pain/">knee pain</a>, or simply want to feel and move better day to day, we’ll work with you to improve movement and reduce tension. Osteopathy is suitable for all ages, from birth to seniority, and we are open 6 days a week.</p>');
     htmlW(els, /ex-accr/).settings.html = '<div class="ex-accr"><img src="' + XF.url('gosc') + '" alt="General Osteopathic Council registered" loading="lazy"><img src="' + XF.url('hcpc') + '" alt="HCPC registered" loading="lazy"></div>';
-    // Treatment carousels: Lichfield names, and Massage in the Recovery tab too
+    // Treatment carousels: Lichfield names; Massage moved to the Recovery tab
     XF.all(els, e => e.widgetType === 'heading' && e.settings.title === 'Baby & Paediatric Osteopathy').forEach(x => x.e.settings.title = 'Cranial &amp; Paediatric Osteopathy');
     XF.all(els, e => e.widgetType === 'heading' && e.settings.title === 'Sports Massage').forEach(x => x.e.settings.title = 'Sports &amp; Deep Tissue Massage');
     const cars = XF.all(els, e => e.widgetType === 'nested-carousel').map(x => x.e);
     if (cars[1]) {
       const src = cars[0].elements.find(sl => XF.all([sl], e => XF.linkOf(e) === '/massage/').length);
       if (src) { const c = XF.clone(src); XF.all([c], e => e.elType === 'container' && XF.linkOf(e)).forEach(x => { x.e.settings.background_image = Object.assign({}, x.e.settings.background_image, XF.img('exhale-c-massage-hd.jpg')); });
-        cars[1].elements.push(c); cars[1].settings.carousel_items.push({ _id: Math.random().toString(16).slice(2, 9), slide_title: 'Sports Massage' }); }
+        cars[1].elements.push(c); cars[1].settings.carousel_items.push({ _id: Math.random().toString(16).slice(2, 9), slide_title: 'Sports Massage' });
+        // move, not copy: massage sits under Recovery & performance only, so each tab shows three different treatments
+        const i0 = cars[0].elements.indexOf(src); cars[0].elements.splice(i0, 1); if (cars[0].settings.carousel_items) cars[0].settings.carousel_items.splice(i0, 1); }
     }
     tryT(els, /^Osteopathy, physiotherapy, massage and more, all under one roof/, 'Osteopathy, physiotherapy and sports massage in Lichfield, all under one roof at 30 Rotten Row.');
     // Team
