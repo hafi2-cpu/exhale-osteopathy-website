@@ -36,7 +36,7 @@
     const st = TXT([story]);
     st[0].settings.editor = P('Lichfield Osteopathic Practice was established in 1983. Today it is a busy clinic of four registered osteopaths, alongside a physiotherapist and a sports massage therapist.');
     st[1].settings.editor = P('Our dedicated team covers a broad spectrum of osteopathic skills, including classical, cranial and paediatric osteopathy, sports injuries and functional medicine. Osteopathy is suitable for all ages, from birth to seniority.');
-    st[2].settings.editor = P('Our sister clinic, ' + A('https://exhaleosteopathy.co.uk/', 'Exhale Osteopathy') + ', is in Sutton Coldfield. We look forward to helping you on your pathway to health.');
+    st[2].settings.editor = P('Lichfield Osteopathic Practice is part of the same group as our sister clinic, ' + A('https://exhaleosteopathy.co.uk/', 'Exhale Osteopathy') + ', in Sutton Coldfield, so you may recognise some of our team and photos from both clinics. We look forward to helping you on your pathway to health.');
     const stats = [['1983', 'Practice established'], ['4', 'Registered osteopaths'], ['6', 'Practitioners'], ['6', 'Days a week open']];
     const sh = H([story]).filter(h => h.settings.header_size === 'span');
     for (let i = 0; i < 4; i++) { sh[i * 2].settings.title = stats[i][0]; sh[i * 2 + 1].settings.title = stats[i][1]; }
@@ -66,7 +66,7 @@
     const lop = cards.find(c => H([c]).some(h => /Lichfield Osteopathic Practice/.test(h.settings.title)));
     if (exh && lop) {
       TXT([exh])[0].settings.editor = P('1 Sutton Oak Corner, Streetly, Sutton Coldfield, B74 2DH · 0121 751 2440');
-      const et = TXT([exh]); et[1].settings.editor = P('Our sister clinic, run by the same owner'); et[2].settings.editor = P('Mon to Fri 09:00 to 20:00 · Sat 08:00 to 14:00'); et[3].settings.editor = P('Plenty of parking right outside');
+      const et = TXT([exh]); et[1].settings.editor = P('Our sister clinic, part of the same group'); et[2].settings.editor = P('Mon to Fri 09:00 to 20:00 · Sat 08:00 to 14:00'); et[3].settings.editor = P('Plenty of parking right outside');
       const eb = W([exh], 'button'); eb[0].settings.text = 'Visit Exhale Osteopathy'; eb[0].settings.link = Object.assign({}, eb[0].settings.link, { url: 'https://exhaleosteopathy.co.uk/', is_external: 'on' });
       if (eb[1]) eb[1].settings.link = Object.assign({}, eb[1].settings.link, { url: 'https://www.google.com/maps/dir/?api=1&destination=Exhale+Osteopathy+Sutton+Coldfield' });
       cards.splice(cards.indexOf(lop), 1); cards.splice(cards.indexOf(exh), 0, lop);
