@@ -152,5 +152,5 @@ settings and redirects be exported and imported.
 - Redirects added: /category/* and /tag/* (old yoga demo archives) -> homepage. All 26 live sitemap URLs and 30+ legacy URLs resolve in one step.
 - Area pages: /osteopath-whittington/ (469, was /osteopath-whittington-alrewas-fradley/, never live), /osteopath-alrewas/ (494), /osteopath-fradley/ (495), /osteopath-shenstone/ (496). Shared template sections make pages 71-91% alike; cut shared sections and give Burntwood and Rugeley local detail before publishing them.
 - Cliniko (Lichfield business): online services are osteopathy (£75/£60), paediatric (£75/£65), massage 60 (£60) and 90 (£80) only. No physio, laser, acupuncture or 30-minute massage online. Practitioners listed for osteopathy: Hafi, Emma, Freta (not David).
-- Site copy: Freta and Emma book online; David and Hafi profile buttons are "Call to book" (phoneOnly in practitioners.json).
+- Site copy: all four osteopaths book online (owner confirmed 7 Dec; owner will sort Cliniko availability).
 - Sitemap cache: Rank Math only refreshed after re-saving Sitemap settings. Re-save after launch.
