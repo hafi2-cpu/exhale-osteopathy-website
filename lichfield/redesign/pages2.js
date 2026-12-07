@@ -248,12 +248,13 @@
   /* ================= TREATMENTS overview (/treatments/) ================= */
   R.treatIndex = () => {
     const els = XF.base(XF.src('p2682'));
-    hero(els, 'Treatments', 'Treatments in Lichfield', 'Osteopathy, physiotherapy, sports massage, acupuncture and laser therapy at 30 Rotten Row, Lichfield. No GP referral needed.', 'exhale-condbg-hd.jpg', 'An osteopath treating a patient’s arm and shoulder');
+    hero(els, 'Treatments', 'Treatments in Lichfield', 'Osteopathy, physiotherapy, sports massage, acupuncture and laser therapy at 30 Rotten Row, Lichfield. No GP referral needed.', 'exhale-sh-osteo-hd.jpg', 'An osteopath treating a patient at Lichfield Osteopathic Practice');
     const S = window.LOP_DATA.treat.S;
     const BY = { '/osteopathy/': ['Osteopathy', 'osteo'], '/peadiatric-osteopathy/': ['Cranial &amp; Paediatric Osteopathy', 'paediatric'], '/acupuncture/': ['Acupuncture', 'acupuncture'],
       '/physiotherapy/': ['Physiotherapy', 'physio'], '/massage/': ['Sports &amp; Deep Tissue Massage', 'massage'], '/laser-therapy/': ['Laser Therapy', 'laser'] };
     XF.all(els, cls(/ex-min/)).forEach(({ e: card }) => {
-      const hs = H([card]); const u = XF.linkOf(hs[0]); const m = BY[u]; if (!m) return;
+      const hs = H([card]); const u = XF.linkOf(hs[0]) || XF.linkOf(card); const m = BY[u];
+      if (!m) { XF.remove(els, card); return; } // Exhale-only services (children's, pregnancy, women's health) are not offered as separate pages here
       hs[0].settings.title = m[0]; if (hs[1]) hs[1].settings.title = esc(S[m[1]].lead.split(/(?<=\.)\s/)[0]);
       W([card], 'image').forEach(im => { im.settings.image = Object.assign({}, im.settings.image, XF.img(XF.IMG_BY_LINK[u]), { alt: '' }); });
       if (card.settings.link) card.settings.link.url = u;
