@@ -252,7 +252,7 @@
     const S = window.LOP_DATA.treat.S;
     const BY = { '/osteopathy/': ['Osteopathy', 'osteo'], '/peadiatric-osteopathy/': ['Cranial &amp; Paediatric Osteopathy', 'paediatric'], '/acupuncture/': ['Acupuncture', 'acupuncture'],
       '/physiotherapy/': ['Physiotherapy', 'physio'], '/massage/': ['Sports &amp; Deep Tissue Massage', 'massage'], '/laser-therapy/': ['Laser Therapy', 'laser'] };
-    XF.all(els, cls(/ex-min/)).forEach(({ e: card }) => {
+    XF.all(els, cls(/(^|\s)ex-mini(\s|$)/)).forEach(({ e: card }) => {
       const hs = H([card]); const u = XF.linkOf(hs[0]) || XF.linkOf(card); const m = BY[u];
       if (!m) { XF.remove(els, card); return; } // Exhale-only services (children's, pregnancy, women's health) are not offered as separate pages here
       hs[0].settings.title = m[0]; if (hs[1]) hs[1].settings.title = esc(S[m[1]].lead.split(/(?<=\.)\s/)[0]);
