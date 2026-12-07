@@ -171,7 +171,9 @@
     H([cs])[1].settings.title = esc(s.condsTitle || 'What we can help with');
     TXT([cs])[0].settings.editor = '<p>' + esc(s.condsLead) + '</p>';
     const grid = one([cs], cls(/ex-minigrid/)); const pat = grid.elements[0];
-    const exCards = grid.elements.map(c => W([c], 'image')[0]).filter(Boolean).map(i => i.settings.image);
+    let exCards = grid.elements.map(c => W([c], 'image')[0]).filter(Boolean).map(i => i.settings.image);
+    // baby concerns need baby photos, not the adult photos from the source layout
+    if (key === 'paediatric') exCards = ['exhale-babies-clinic-treatment.jpg', 'exhale-babies-cranial-hold.jpg', 'exhale-w-baby-hd.jpg', 'exhale-i-baby-hd.jpg', 'exhale-cranial-head-hold.jpg'].map(n => XF.img(n));
     grid.elements = s.conds.map((c, ci0) => {
       const card = XF.clone(pat); const u = R.condUrl(lc(c));
       const ci = W([card], 'image')[0]; ci.settings.image = Object.assign({}, ci.settings.image, u ? XF.img(XF.IMG_BY_LINK[u]) : exCards[ci0 % exCards.length], { alt: '' });
@@ -309,7 +311,7 @@
     hh[1].settings.title = esc(p.role); hh[2].settings.title = name; hh[3].settings.title = esc(p.reg);
     TXT([hero])[0].settings.editor = '<p>' + esc(p.lead) + '</p>';
     one([hero], e => e.widgetType === 'html' && /ex-ticks/.test(e.settings.html)).settings.html = R.ticks(p.creds).replace('class="ex-ticks"', 'class="ex-ticks ex-ticks--dark"');
-    const bt = W([hero], 'button'); if (bt[0]) { bt[0].settings.text = 'Book with ' + first; bt[0].settings.link = Object.assign({}, bt[0].settings.link, { url: XF.BOOK, is_external: 'on' }); }
+    const bt = W([hero], 'button'); if (bt[0]) { if (p.phoneOnly) { bt[0].settings.text = 'Call to book with ' + first; bt[0].settings.link = Object.assign({}, bt[0].settings.link, { url: 'tel:+441543252673', is_external: '' }); } else { bt[0].settings.text = 'Book with ' + first; bt[0].settings.link = Object.assign({}, bt[0].settings.link, { url: XF.BOOK, is_external: 'on' }); } }
     one([hero], e => e.widgetType === 'html' && /<picture/.test(e.settings.html)).settings.html = R.heroPic(p.portrait || key, 'center top', 'Portrait of ' + lc(p.name));
     one([hero], e => e.widgetType === 'html' && /ex-floatcard/.test(e.settings.html)).settings.html =
       '<div class="ex-floatcard ex-floatcard--prof"><span class="ex-fc-k">In clinic at</span><span class="ex-fc-b">30 Rotten Row, Lichfield</span><span class="ex-fc-t">' + DAYS[key] + '</span></div>';
@@ -366,8 +368,12 @@
     R.accr(els);
     const bb = one(els, id('book'));
     H([bb])[1].settings.title = 'Book an appointment with ' + first;
-    TXT([bb])[0].settings.editor = '<p>Book online in under a minute, or call 01543 252673 and ask for ' + first + '.</p>';
-    XF.all([bb], e => e.widgetType === 'html').forEach(x => { x.e.settings.html = x.e.settings.html.replace(/Hafi/g, first); });
+    TXT([bb])[0].settings.editor = p.phoneOnly ? '<p>' + first + '’s appointments are booked by phone. Call 01543 252673 and we’ll find you a time, or book online with another member of the team.</p>' : '<p>Book online in under a minute, or call 01543 252673 and ask for ' + first + '.</p>';
+    XF.all([bb], e => e.widgetType === 'html').forEach(x => {
+      let h = x.e.settings.html.replace(/Hafi/g, first);
+      if (p.phoneOnly) h = h.replace(/href="https:\/\/[^"]*cliniko[^"]*"/, 'href="tel:+441543252673"').replace(/ target="_blank"( rel="[^"]*")?/, '').replace(/Book with ([A-Z][a-z]+)/, 'Call to book with $1').replace(/See [^<]*next available appointments\.?/, 'Call 01543 252673 and we’ll find you a time.');
+      x.e.settings.html = h;
+    });
     return els;
   };
 })();

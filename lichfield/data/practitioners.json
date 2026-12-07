@@ -286,7 +286,8 @@
      "t": "A keen sportsman",
      "d": "Played football and studied various martial arts to a high level."
     }
-   ]
+   ],
+   "phoneOnly": true
   },
   "david": {
    "name": "David Brown",

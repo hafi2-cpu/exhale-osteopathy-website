@@ -63,7 +63,7 @@
      "title": "Our osteopaths and their days",
      "paras": [
       "Four registered osteopaths work at Lichfield Osteopathic Practice: <a class=\"ex-underline-olive ex-w400\" href=\"/emma-thompson/\">Emma Thompson</a> on Mondays, <a class=\"ex-underline-olive ex-w400\" href=\"/freta-teklesenbet/\">Freta Teklesenbet</a> on Mondays, Tuesdays, Wednesdays and Fridays, <a class=\"ex-underline-olive ex-w400\" href=\"/david-brown/\">David Brown</a> on Thursdays and <a class=\"ex-underline-olive ex-w400\" href=\"/hafi-rahman/\">Hafi Rahman</a> on Fridays.",
-      "You can book with any of them online, or call us on 01543 252673 and we'll help you find a time."
+      "You can book online with Freta, Emma or David. Hafi’s appointments are booked by phone, so call us on 01543 252673 if you’d like to see him or want help finding a time."
      ]
     },
     {
@@ -1040,7 +1040,7 @@
     [
      "shiraz",
      "shabana",
-     "peter"
+     "tom"
     ]
    ]
   },
@@ -1474,9 +1474,9 @@
    "reviews": [
     "What our <em class=\"sb-it\">patients say</em>",
     [
-     "adele",
      "shabana",
-     "peter"
+     "peter",
+     "jon"
     ]
    ]
   },
@@ -1635,8 +1635,8 @@
     "What our <em class=\"sb-it\">patients say</em>",
     [
      "shabana",
-     "kimberley",
-     "james"
+     "tom",
+     "elliott"
     ]
    ]
   },
@@ -1791,7 +1791,7 @@
     "What our <em class=\"sb-it\">patients say</em>",
     [
      "peter",
-     "garbo",
+     "tom",
      "adele"
     ]
    ]
@@ -1952,7 +1952,7 @@
     [
      "shiraz",
      "shabana",
-     "peter"
+     "jon"
     ]
    ]
   }
