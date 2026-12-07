@@ -146,3 +146,11 @@ settings and redirects be exported and imported.
 - Migration method: copy the new site into the live site's existing SiteGround space (SiteGround Migrator), so the domain, SSL and DNS stay put. Full backups of both sites first.
 - Privacy policy published on staging at /privacy-policy/ (page 3), linked in the footer; data controller Walsall Osteopathic Clinic Ltd. ICO registration number not shown yet.
 - Cookie banner: add with GA4 at launch (analytics only after consent).
+
+## Final audit (7 Dec 2026)
+- Live site: no GA4, GTM, Ads or other tracking scripts; Search Console verified by DNS TXT (unaffected by migration).
+- Redirects added: /category/* and /tag/* (old yoga demo archives) -> homepage. All 26 live sitemap URLs and 30+ legacy URLs resolve in one step.
+- Area pages: /osteopath-whittington/ (469, was /osteopath-whittington-alrewas-fradley/, never live), /osteopath-alrewas/ (494), /osteopath-fradley/ (495), /osteopath-shenstone/ (496). Shared template sections make pages 71-91% alike; cut shared sections and give Burntwood and Rugeley local detail before publishing them.
+- Cliniko (Lichfield business): online services are osteopathy (£75/£60), paediatric (£75/£65), massage 60 (£60) and 90 (£80) only. No physio, laser, acupuncture or 30-minute massage online. Practitioners listed for osteopathy: Hafi, Emma, Freta (not David).
+- Site copy: Freta and Emma book online; David and Hafi profile buttons are "Call to book" (phoneOnly in practitioners.json).
+- Sitemap cache: Rank Math only refreshed after re-saving Sitemap settings. Re-save after launch.
