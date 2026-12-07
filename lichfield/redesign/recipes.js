@@ -101,6 +101,8 @@
         // move, not copy: massage sits under Recovery & performance only, so each tab shows three different treatments
         const i0 = cars[0].elements.indexOf(src); cars[0].elements.splice(i0, 1); if (cars[0].settings.carousel_items) cars[0].settings.carousel_items.splice(i0, 1); }
     }
+    // each tab now holds three treatments: show three across so the carousel does not repeat the first card
+    cars.forEach(c => { c.settings.slides_to_show = '3'; });
     tryT(els, /^Osteopathy, physiotherapy, massage and more, all under one roof/, 'Osteopathy, physiotherapy and sports massage in Lichfield, all under one roof at 30 Rotten Row.');
     // Team
     rebuildPeople(els, TEAM); // name and role only (cleaner); bios live on Meet the Team and profiles
