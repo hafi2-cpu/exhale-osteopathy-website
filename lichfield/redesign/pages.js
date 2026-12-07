@@ -348,7 +348,7 @@
     const sg = one([sp], cls(/ex-minigrid/)); const spat = sg.elements[0];
     sg.elements = (p.interests || []).map(x => {
       const card = XF.clone(spat); const u = /bab|child|infant/i.test(x.t) ? '/peadiatric-osteopathy/' : R.condUrl(x.t);
-      const ci = W([card], 'image')[0]; ci.settings.image = Object.assign({}, ci.settings.image, XF.img((u && XF.IMG_BY_LINK[u]) || x.img || 'hands-deep'), { alt: '' });
+      const ci = W([card], 'image')[0]; ci.settings.image = Object.assign({}, ci.settings.image, XF.img((/\.jpg$/.test(x.img || '') && x.img) || (u && XF.IMG_BY_LINK[u]) || x.img || 'hands-deep'), { alt: '' });
       const ch = H([card])[0]; ch.settings.title = esc(x.t); TXT([card])[0].settings.editor = '<p>' + esc(x.d) + '</p>';
       [ci, ch].forEach(w => { if (u) w.settings.link = Object.assign({}, w.settings.link, { url: u }); else delete w.settings.link; });
       return card;
