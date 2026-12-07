@@ -182,7 +182,7 @@
     if (key === 'paediatric') exCards = ['exhale-babies-clinic-treatment.jpg', 'exhale-babies-cranial-hold.jpg', 'exhale-w-baby-hd.jpg', 'exhale-i-baby-hd.jpg', 'exhale-cranial-head-hold.jpg'].map(n => XF.img(n));
     // massage cards show massage, not taping or mobilisation photos from the source layout
     if (key === 'massage') exCards = ['exhale-calf-massage.jpg', 'exhale-sports-massage-shoulder-blade.jpg', 'exhale-massage-neck-shoulders.jpg', 'hands-leg', 'exhale-lower-back-massage.jpg', 'hands-deep'].map(n => XF.img(n));
-    const CARD_IMG = { 'post-operative rehab': 'exhale-rehab-dumbbell-exercise.jpg', 'joint stiffness': 'exhale-knee-hip-flexion-assessment.jpg', 'posture problems from driving or work': 'posture-bend', 'changes to posture in pregnancy': 'pregnancy-posture' };
+    const CARD_IMG = { 'post-operative rehab': 'exhale-rehab-dumbbell-exercise.jpg', 'joint stiffness': 'exhale-knee-hip-flexion-assessment.jpg', 'posture problems from driving or work': 'posture-bend', 'changes to posture in pregnancy': 'pregnancy-posture', 'arthritis pain': 'arthritis-knee' };
     grid.elements = s.conds.map((c, ci0) => {
       const card = XF.clone(pat); const u = R.condUrl(lc(c));
       const ci = W([card], 'image')[0]; ci.settings.image = Object.assign({}, ci.settings.image, key === 'massage' ? exCards[ci0 % exCards.length] : CARD_IMG[c.toLowerCase()] ? XF.img(CARD_IMG[c.toLowerCase()]) : u ? XF.img(XF.IMG_BY_LINK[u]) : exCards[ci0 % exCards.length], { alt: '' });
