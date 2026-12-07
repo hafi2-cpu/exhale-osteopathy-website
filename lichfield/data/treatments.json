@@ -1048,7 +1048,7 @@
    "name": "Burntwood",
    "short": "Lichfield",
    "h1": "Osteopath near Burntwood",
-   "lead": "Osteopathy, physiotherapy and sports massage for people in Burntwood, at Lichfield Osteopathic Practice, about 15 minutes away by car.",
+   "lead": "Osteopathy, physiotherapy and sports massage for people in Burntwood, Chasetown, Chase Terrace and Hammerwich, at Lichfield Osteopathic Practice, about 15 minutes away by car.",
    "heroImg": "osteo-freta",
    "heroPos": "60% 35%",
    "facts": [
@@ -1090,7 +1090,8 @@
      "id": "getting-here",
      "title": "Getting here from Burntwood",
      "paras": [
-      "Drive east from Burntwood into Lichfield. The clinic is at 30 Rotten Row, a few minutes’ walk from Lichfield city centre.",
+      "From Burntwood, take the A5190 east into Lichfield. The clinic is at 30 Rotten Row, a few minutes’ walk from Lichfield city centre.",
+      "From Chasetown, Chase Terrace or Hammerwich the route is the same: join the A5190 towards Lichfield.",
       "There is parking outside, and free parking at Tesco a few minutes’ walk away."
      ]
     },
@@ -1160,6 +1161,10 @@
      "a": "Lichfield Osteopathic Practice is at 30 Rotten Row, Lichfield WS13 6JB. From Burntwood it is about 4 miles, or roughly 15 minutes by car."
     },
     {
+     "q": "Do you see patients from Chasetown, Chase Terrace and Hammerwich?",
+     "a": "Yes. Anyone can book with us directly, wherever they live. From Chasetown, Chase Terrace or Hammerwich it is a short drive along the A5190 into Lichfield."
+    },
+    {
      "q": "Is there parking?",
      "a": "Yes. There is parking outside, and free parking at Tesco a few minutes’ walk away."
     },
@@ -1186,7 +1191,7 @@
    "name": "Rugeley &amp; Armitage",
    "short": "Lichfield",
    "h1": "Osteopath near Rugeley &amp; Armitage",
-   "lead": "Osteopathy, physiotherapy and sports massage for people in Rugeley, Armitage and Handsacre, at Lichfield Osteopathic Practice.",
+   "lead": "Osteopathy, physiotherapy and sports massage for people in Rugeley, Brereton, Armitage and Handsacre, at Lichfield Osteopathic Practice.",
    "heroImg": "osteo-freta",
    "heroPos": "60% 35%",
    "facts": [
@@ -1228,7 +1233,7 @@
      "id": "getting-here",
      "title": "Getting here from Rugeley and Armitage",
      "paras": [
-      "Head south on the A51 towards Lichfield. The clinic is at 30 Rotten Row, a few minutes’ walk from Lichfield city centre.",
+      "From Rugeley, head south on the A51 through Brereton, Armitage and Handsacre towards Lichfield. The clinic is at 30 Rotten Row, a few minutes’ walk from Lichfield city centre.",
       "There is parking outside, and free parking at Tesco a few minutes’ walk away."
      ]
     },
@@ -1296,6 +1301,10 @@
     {
      "q": "How far is the clinic from Rugeley or Armitage?",
      "a": "Lichfield Osteopathic Practice is at 30 Rotten Row, Lichfield WS13 6JB. From Rugeley or Armitage it is around 15 to 20 minutes by car along the A51."
+    },
+    {
+     "q": "Do you see patients from Brereton and Handsacre?",
+     "a": "Yes. Anyone can book with us directly, wherever they live. Brereton, Armitage and Handsacre are all on the A51, so the drive into Lichfield is straightforward."
     },
     {
      "q": "Is there parking?",

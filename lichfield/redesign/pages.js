@@ -115,6 +115,12 @@
     XF.all(els, e => e.widgetType === 'html' && /<picture/.test(e.settings.html || '')).forEach(x => { x.e.settings.html = x.e.settings.html.replace(/alt="[^"]*"/, 'alt="An osteopath treating a patient at Lichfield Osteopathic Practice"'); });
     const book = one(els, cls(/ex-lfbook/)); H([book])[0].settings.title = 'Book an appointment';
     const fq = XF.all(els, e => e.settings && e.settings._element_id === 'faqs')[0]; if (fq) H([fq.e])[1].settings.title = 'Your questions, answered';
+    // Area pages keep only what is specific to the area: the conditions grid, first-visit steps and
+    // treatment carousel are word-for-word the same as on /osteopathy/, so they are dropped here (thin-content risk)
+    ['conditions', 'expect'].forEach(v => { const x = XF.all(els, e => e.settings && e.settings._element_id === v)[0]; if (x) XF.remove(els, x.e); });
+    const car = W(els, 'nested-carousel')[0];
+    if (car) { const top = els.find(t => t === car || XF.all([t], e => e === car).length); if (top) els.splice(els.indexOf(top), 1); }
+    XF.all(els, e => e.widgetType === 'html' && /ex-toc/.test(e.settings.html || '')).forEach(x => { x.e.settings.html = x.e.settings.html.replace(/<a href="#(conditions|expect)">[^<]*<\/a>/g, ''); });
     return els;
   };
   R.treatmentFrom = (key, src) => {

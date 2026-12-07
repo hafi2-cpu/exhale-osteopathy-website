@@ -74,9 +74,9 @@
   R.home = () => {
     const els = XF.base(XF.src('p11'));
     htmlW(els, /<picture/).settings.html = R.heroPic('hero', '50% 40%', 'Hands-on treatment at Lichfield Osteopathic Practice').replace('<picture class="ex-hp">', '<picture>');
-    T(els, /^Family osteopaths in Sutton/i, 'Osteopathy, physiotherapy &amp; sports massage in Lichfield');
+    T(els, /^Family osteopaths in Sutton/i, 'Your local osteopath in Lichfield'); // H1, approved 7 Dec
     T(els, /^Move freely/, 'Move freely. Live well. <em class="sb-it">Feel like you again.</em>');
-    T(els, /At Exhale we look beyond/, '<p>Welcome to Lichfield Osteopathic Practice, established in 1983. Our registered osteopaths, physiotherapist and sports massage therapist offer a truly holistic approach to health, for all ages from birth to seniority.</p>');
+    T(els, /At Exhale we look beyond/, '<p class="lop-hero-sub"><strong>Osteopathy, physiotherapy &amp; sports massage</strong></p><p>Welcome to Lichfield Osteopathic Practice, established in 1983. Our registered osteopaths, physiotherapist and sports massage therapist offer a truly holistic approach to health, for all ages from birth to seniority.</p>');
     const gl = htmlW(els, /sb-glance/);
     const li = (svg, a, b) => '<li><span class="sb-gl-ic"><svg viewBox="0 0 32 32" aria-hidden="true">' + svg + '</svg></span><span class="sb-gl-tx"><strong>' + a + '</strong><span>' + b + '</span></span></li>';
     gl.settings.html = '<ul class="sb-glance" aria-label="At a glance">' +
