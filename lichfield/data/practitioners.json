@@ -387,7 +387,8 @@
      "t": "Strength &amp; conditioning",
      "d": "Further courses in strength and conditioning."
     }
-   ]
+   ],
+   "phoneOnly": true
   },
   "zoe": {
    "name": "Zoe Goodwin",

@@ -368,7 +368,7 @@
     R.accr(els);
     const bb = one(els, id('book'));
     H([bb])[1].settings.title = 'Book an appointment with ' + first;
-    TXT([bb])[0].settings.editor = p.phoneOnly ? '<p>' + first + '’s appointments are booked by phone. Call 01543 252673 and we’ll find you a time, or book online with another member of the team.</p>' : '<p>Book online in under a minute, or call 01543 252673 and ask for ' + first + '.</p>';
+    TXT([bb])[0].settings.editor = p.phoneOnly ? '<p>' + first + '’s appointments are booked by phone. Call 01543 252673 and we’ll find you a time.</p>' : '<p>Book online in under a minute, or call 01543 252673 and ask for ' + first + '.</p>';
     XF.all([bb], e => e.widgetType === 'html').forEach(x => {
       let h = x.e.settings.html.replace(/Hafi/g, first);
       if (p.phoneOnly) h = h.replace(/href="https:\/\/[^"]*cliniko[^"]*"/, 'href="tel:+441543252673"').replace(/ target="_blank"( rel="[^"]*")?/, '').replace(/Book with ([A-Z][a-z]+)/, 'Call to book with $1').replace(/See [^<]*next available appointments\.?/, 'Call 01543 252673 and we’ll find you a time.');
