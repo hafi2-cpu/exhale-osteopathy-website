@@ -17,7 +17,7 @@ html body .e-con.ex-nowrap > .e-con.ex-fit:first-child:has(> .elementor-widget-h
 html body .e-con.ex-nowrap > .e-con.ex-fit:first-child:has(> .elementor-widget-heading:only-child) .elementor-heading-title{width:auto!important;text-align:center;line-height:1}
 /* condition pages: 5 clinicians in one row, 6 as two rows of three (desktop) */
 @media (min-width:1025px){
-html body .elementor .ex-team3:has(> :nth-child(5):last-child){grid-template-columns:repeat(5,minmax(0,1fr))}
-html body .elementor .ex-team3:has(> :nth-child(6)){grid-template-columns:repeat(3,minmax(0,1fr))}
+html body .e-con.ex-team3:has(> .ex-person:nth-child(5):last-child){grid-template-columns:repeat(5,minmax(0,1fr))!important}
+html body .e-con.ex-team3:has(> .ex-person:nth-child(6)){grid-template-columns:repeat(3,minmax(0,1fr))!important}
 }
 /* lop-soft-olive END */
